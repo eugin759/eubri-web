@@ -54,6 +54,27 @@
     </section>
     <section class="section catalog-section" aria-label="Catálogo de productos">
       <div class="container">
+        <section class="catalog-overview" aria-labelledby="catalog-overview-title">
+          <h2 id="catalog-overview-title">Equipamiento para el control y la infraestructura de tu empresa</h2>
+          <p>En EUBRI asesoramos a empresas en Guadalajara y su zona metropolitana para seleccionar equipos de identificación, seguridad y conectividad. El catálogo incluye opciones de distintas marcas; solicita una cotización para validar compatibilidad y alcance de instalación.</p>
+          <div class="catalog-overview-grid">
+            <div>
+              <h3>Categorías de producto</h3>
+              <ul>
+                <li><strong>Biometría y Asistencia:</strong> terminales para identificación y registro de personal.</li>
+                <li><strong>Control de Acceso:</strong> lectores, controladores y componentes para administrar entradas.</li>
+                <li><strong>Videovigilancia IP:</strong> cámaras y equipos para supervisión de instalaciones.</li>
+                <li><strong>Redes Empresariales:</strong> conectividad cableada e inalámbrica para organizaciones.</li>
+                <li><strong>Infraestructura y Cableado:</strong> componentes para instalación y conectividad.</li>
+              </ul>
+            </div>
+            <div>
+              <h3>Marcas disponibles</h3>
+              <p>El catálogo reúne equipos de ZKTECO, HIKVISION, HONEYWELL, EPCOM, RUIJIE, UBIQUITI, GRANDSTREAM y PANDUIT.</p>
+              <p>Busca por modelo o característica, filtra por categoría o marca y solicita una cotización directa por WhatsApp.</p>
+            </div>
+          </div>
+        </section>
         <div class="catalog-filters">
           <label class="catalog-search">Buscar por modelo o palabra clave
             <input type="search" data-catalog-search placeholder="Ej. cámara IP, PRO-MA-QR" autocomplete="off">
@@ -61,15 +82,9 @@
           <fieldset class="filter-group"><legend>Categoría</legend><div class="filter-options" data-category-filter></div></fieldset>
           <fieldset class="filter-group"><legend>Marca</legend><div class="filter-options" data-brand-filter></div></fieldset>
         </div>
-        <p class="catalog-result-count" data-catalog-count aria-live="polite">Cargando catálogo…</p>
-        <div class="product-grid" data-product-grid aria-live="polite">
-          <p class="loading-message">Cargando productos…</p>
-        </div>
-        <div class="catalog-empty" data-catalog-empty hidden>
-          <h2>No encontramos productos con esos filtros.</h2>
-          <p>Prueba con otra búsqueda o restablece los filtros.</p>
-          <button class="button button-primary" type="button" data-clear-filters>Limpiar filtros</button>
-        </div>
+        <p class="catalog-result-count" data-catalog-count aria-live="polite"></p>
+        <div class="product-grid" data-product-grid aria-live="polite" aria-busy="true"></div>
+        <div data-catalog-empty-container></div>
         <section class="catalog-cta">
           <div><p class="eyebrow"><span></span> COTIZACIÓN PERSONALIZADA</p><h2>¿No encuentras un producto o modelo específico?</h2>
             <p>Envíanos mensaje para una consulta y cotización personalizada.</p></div>
