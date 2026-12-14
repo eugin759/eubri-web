@@ -1,26 +1,55 @@
 <!doctype html>
-<html lang="es">
+<html lang="es-MX">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#102b49">
-  <meta name="description" content="EUBRI Ingeniería y Sistemas. Soluciones de control de asistencia, integración tecnológica y desarrollo de software a medida.">
-  <title>EUBRI | Ingeniería y Sistemas</title>
+  <meta name="description" content="EUBRI ayuda a empresas de Guadalajara, Jalisco a prepararse para la reforma de digitalización con soluciones de control tecnológico, biometría, redes y software.">
+  <meta name="robots" content="index, follow">
+  <title>EUBRI | Digitalización y soluciones tecnológicas para empresas</title>
+  <link rel="canonical" href="https://eubri.mx/">
+  <meta property="og:title" content="EUBRI | Digitalización y soluciones tecnológicas para empresas">
+  <meta property="og:description" content="Te ayudamos a cumplir con la nueva reforma de digitalización y control tecnológico empresarial en Guadalajara, Jalisco.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://eubri.mx/">
+  <meta property="og:image" content="https://eubri.mx/assets/logo.webp">
+  <meta property="og:locale" content="es_MX">
   <link rel="icon" type="image/webp" href="assets/logo.webp">
   <link rel="stylesheet" href="styles.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ProfessionalService",
+    "name": "EUBRI Ingeniería y Sistemas",
+    "url": "https://eubri.mx/",
+    "image": "https://eubri.mx/assets/logo.webp",
+    "telephone": "+523311492540",
+    "email": "contacto@eubri.mx",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Guadalajara",
+      "addressRegion": "Jalisco",
+      "addressCountry": "MX"
+    },
+    "areaServed": {
+      "@type": "Place",
+      "name": "Guadalajara, Jalisco, México"
+    }
+  }
+  </script>
 </head>
 <body>
   <header class="site-header">
     <div class="container nav-wrap">
-      <a class="brand" href="#inicio" aria-label="EUBRI, inicio">
+      <a class="brand" href="index.html" aria-label="EUBRI, inicio">
         <img src="assets/logo.webp" alt="EUBRI Ingeniería y Sistemas">
       </a>
-      <button class="menu-toggle" aria-label="Abrir menú" aria-expanded="false">☰</button>
-      <nav class="nav-links" aria-label="Navegación principal">
-        <a href="#soluciones">Soluciones</a>
-        <a href="#metodologia">Cómo trabajamos</a>
-        <a href="#nosotros">Nosotros</a>
-        <a class="nav-contact" href="#contacto">Contacto</a>
+      <button class="menu-toggle" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="primary-navigation">☰</button>
+      <nav class="nav-links" id="primary-navigation" aria-label="Navegación principal">
+        <a href="index.html" aria-current="page">Inicio</a>
+        <a href="servicios.html">Servicios</a>
+        <a href="catalogo.html">Catálogo</a>
+        <a class="nav-contact" href="contacto.html">Contacto</a>
       </nav>
     </div>
   </header>
@@ -29,119 +58,99 @@
     <section class="hero" id="inicio">
       <div class="container hero-grid">
         <div class="hero-copy">
-          <p class="eyebrow"><span></span> INGENIERÍA Y SISTEMAS</p>
-          <h1>Tecnología aplicada a las necesidades de tu empresa.</h1>
-          <p class="hero-text">Integramos equipos, software y conocimiento técnico para implementar soluciones que ayudan a mejorar los procesos de tu organización.</p>
+          <p class="eyebrow"><span></span> LEY NACIONAL PARA ELIMINAR TRÁMITES BUROCRÁTICOS / REFORMA DE DIGITALIZACIÓN</p>
+          <h1>Que no te agarre por sorpresa.</h1>
+          <p class="hero-text">Te ayudamos a cumplir con la nueva reforma de digitalización y control tecnológico empresarial con soluciones prácticas, equipos confiables e implementación acompañada.</p>
           <div class="hero-actions">
-            <a class="button button-primary" data-whatsapp href="#contacto">Hablemos por WhatsApp <span>↗</span></a>
-            <a class="text-link" href="#soluciones">Conoce nuestras soluciones <span>↓</span></a>
+            <a class="button button-primary" data-whatsapp-message="Hola, quiero preparar a mi empresa para la nueva reforma de digitalización y control tecnológico." data-whatsapp href="contacto.html">Hablemos por WhatsApp <span>↗</span></a>
+            <a class="text-link" href="servicios.html">Conoce nuestras soluciones <span>↗</span></a>
           </div>
-          <div class="hero-note"><span class="status-dot"></span> Atención y soluciones para empresas</div>
+          <div class="hero-note"><span class="status-dot"></span> Atención a empresas en Guadalajara, Jalisco y su zona metropolitana</div>
         </div>
         <div class="hero-visual" aria-label="Identidad de EUBRI">
           <div class="visual-glow"></div>
           <div class="visual-card">
-            <img src="assets/logo.webp" alt="Logotipo de EUBRI">
+            <img src="assets/logo.webp" alt="Logotipo de EUBRI Ingeniería y Sistemas">
             <div class="visual-caption">
               <span>TECNOLOGÍA</span><i></i><span>INTEGRACIÓN</span><i></i><span>DESARROLLO</span>
             </div>
           </div>
           <div class="floating-chip chip-one"><span class="chip-icon">⌁</span> Soluciones integrales</div>
-          <div class="floating-chip chip-two"><span class="chip-icon">⌘</span> Desarrollo a medida</div>
+          <div class="floating-chip chip-two"><span class="chip-icon">⌘</span> Implementación B2B</div>
         </div>
       </div>
     </section>
 
-    <section class="trust-strip" aria-label="Áreas de trabajo">
-      <div class="container trust-inner">
-        <span>CONTROL DE ASISTENCIA</span><b>•</b><span>INTEGRACIÓN TECNOLÓGICA</span><b>•</b><span>DESARROLLO DE SOFTWARE</span>
+    <section class="trust-strip" aria-label="Marcas tecnológicas integradas">
+      <div class="container trust-inner brand-strip">
+        <span>INTEGRACIÓN MULTIMARCA</span><b>•</b><span>HIKVISION</span><b>•</b><span>ZKTECO</span><b>•</b><span>RUIJIE</span>
       </div>
     </section>
 
-    <section class="section solutions" id="soluciones">
+    <section class="section solutions" aria-labelledby="solutions-title">
       <div class="container">
         <div class="section-heading">
-          <p class="eyebrow"><span></span> LO QUE HACEMOS</p>
-          <h2>Soluciones pensadas para funcionar.</h2>
-          <p>Desde la selección del equipo hasta su puesta en marcha, o mediante software diseñado para necesidades específicas.</p>
+          <p class="eyebrow"><span></span> SOLUCIONES PARA TU OPERACIÓN</p>
+          <h2 id="solutions-title">Tecnología que trabaja para tu empresa.</h2>
+          <p>Integramos hardware, infraestructura y software con asesoría e implementación de principio a fin.</p>
         </div>
         <div class="solution-grid">
           <article class="solution-card featured">
-            <div class="card-top"><span class="card-number">01</span><span class="card-icon">◉</span></div>
-            <h3>Control de asistencia</h3>
-            <p>Implementación de sistemas para el registro y administración de asistencia del personal.</p>
-            <ul>
-              <li>Suministro de equipos</li>
-              <li>Configuración e instalación</li>
-              <li>Puesta en marcha y capacitación</li>
-            </ul>
-            <a class="card-link" data-whatsapp-message="Hola, me interesa conocer sus soluciones de control de asistencia." data-whatsapp href="#contacto">Solicitar información <span>↗</span></a>
+            <div class="card-top"><span class="card-number">01</span><span class="card-icon" aria-hidden="true">◉</span></div>
+            <h3>Biometría y asistencia</h3>
+            <p>Registro confiable de asistencia, horarios e incidencias con equipos adecuados a tu operación.</p>
+            <a class="card-link" href="servicios.html#asistencia">Explorar servicios <span>↗</span></a>
           </article>
           <article class="solution-card">
-            <div class="card-top"><span class="card-number">02</span><span class="card-icon">⌘</span></div>
-            <h3>Desarrollo de software</h3>
-            <p>Soluciones de software adaptadas a procesos y requerimientos particulares de cada organización.</p>
-            <ul>
-              <li>Análisis de requerimientos</li>
-              <li>Desarrollo personalizado</li>
-              <li>Integración con sistemas existentes</li>
-            </ul>
-            <a class="card-link" data-whatsapp-message="Hola, necesito información sobre desarrollo de software a medida." data-whatsapp href="#contacto">Platicar sobre mi proyecto <span>↗</span></a>
+            <div class="card-top"><span class="card-number">02</span><span class="card-icon" aria-hidden="true">⌬</span></div>
+            <h3>Redes y videovigilancia</h3>
+            <p>Infraestructura de red, conectividad empresarial y sistemas de videovigilancia integrados.</p>
+            <a class="card-link" href="servicios.html#infraestructura">Explorar servicios <span>↗</span></a>
           </article>
           <article class="solution-card">
-            <div class="card-top"><span class="card-number">03</span><span class="card-icon">⌬</span></div>
-            <h3>Integración tecnológica</h3>
-            <p>Conexión e implementación de herramientas tecnológicas para atender necesidades operativas.</p>
-            <ul>
-              <li>Evaluación de necesidades</li>
-              <li>Configuración de soluciones</li>
-              <li>Acompañamiento en implementación</li>
-            </ul>
-            <a class="card-link" data-whatsapp-message="Hola, quiero consultar sobre una integración tecnológica." data-whatsapp href="#contacto">Consultar una solución <span>↗</span></a>
+            <div class="card-top"><span class="card-number">03</span><span class="card-icon" aria-hidden="true">⌘</span></div>
+            <h3>Software a medida</h3>
+            <p>Aplicaciones e integraciones creadas para las necesidades y procesos de tu organización.</p>
+            <a class="card-link" href="servicios.html#software">Explorar servicios <span>↗</span></a>
           </article>
         </div>
       </div>
     </section>
 
-    <section class="process-section" id="metodologia">
+    <section class="featured-products section" aria-labelledby="featured-title">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow"><span></span> EQUIPAMIENTO SELECCIONADO</p>
+          <h2 id="featured-title">Productos destacados.</h2>
+          <p>Algunas opciones de nuestro catálogo multimarca para fortalecer el control y la infraestructura de tu empresa.</p>
+        </div>
+        <div class="featured-carousel" data-featured-carousel role="region" aria-label="Productos destacados" aria-roledescription="carrusel">
+          <div class="featured-product" data-featured-product aria-live="polite">
+            <p class="loading-message">Cargando productos destacados…</p>
+          </div>
+          <div class="carousel-controls">
+            <button type="button" data-featured-prev aria-label="Producto destacado anterior">← Anterior</button>
+            <span data-featured-position aria-live="polite"></span>
+            <button type="button" data-featured-next aria-label="Producto destacado siguiente">Siguiente →</button>
+          </div>
+        </div>
+        <p class="catalog-link-wrap"><a class="text-link" href="catalogo.html">Ver todo el catálogo <span>↗</span></a></p>
+      </div>
+    </section>
+
+    <section class="process-section">
       <div class="container process-grid">
         <div class="process-intro">
-          <p class="eyebrow eyebrow-light"><span></span> NUESTRA FORMA DE TRABAJAR</p>
+          <p class="eyebrow eyebrow-light"><span></span> ACOMPAÑAMIENTO B2B</p>
           <h2>De la necesidad a una solución implementada.</h2>
-          <p>Buscamos que cada proyecto tenga un alcance claro y una implementación adecuada a la operación del cliente.</p>
-          <a class="button button-light" data-whatsapp href="#contacto">Cuéntanos qué necesitas <span>↗</span></a>
+          <p>Analizamos el contexto de tu empresa, proponemos una solución y te acompañamos durante su puesta en marcha.</p>
+          <a class="button button-light" data-whatsapp href="contacto.html">Cuéntanos qué necesitas <span>↗</span></a>
         </div>
         <div class="process-steps">
-          <article><span>01</span><div><h3>Entendemos tu necesidad</h3><p>Revisamos el proceso, el entorno y los objetivos del proyecto.</p></div></article>
-          <article><span>02</span><div><h3>Definimos la solución</h3><p>Proponemos el equipo, software o integración que corresponda.</p></div></article>
-          <article><span>03</span><div><h3>Implementamos</h3><p>Configuramos, instalamos y verificamos el funcionamiento.</p></div></article>
-          <article><span>04</span><div><h3>Capacitamos</h3><p>Orientamos al personal para facilitar el uso de la solución.</p></div></article>
-        </div>
-      </div>
-    </section>
-
-    <section class="section about" id="nosotros">
-      <div class="container about-grid">
-        <div class="about-mark"><img src="assets/logo.webp" alt="EUBRI Ingeniería y Sistemas"></div>
-        <div class="about-copy">
-          <p class="eyebrow"><span></span> EUBRI</p>
-          <h2>Ingeniería y sistemas con enfoque práctico.</h2>
-          <p>EUBRI integra tecnología para atender necesidades reales de las empresas. Nuestro enfoque combina equipamiento, configuración, instalación y desarrollo de software, según lo que cada proyecto requiera.</p>
-          <p>No todas las organizaciones necesitan la misma herramienta. Por eso partimos de entender el problema antes de definir cómo resolverlo.</p>
-        </div>
-      </div>
-    </section>
-
-    <section class="contact-section" id="contacto">
-      <div class="container contact-wrap">
-        <div>
-          <p class="eyebrow eyebrow-light"><span></span> CONTACTO</p>
-          <h2>¿Tienes un proyecto en mente?</h2>
-          <p>Cuéntanos qué necesita tu empresa. Podemos revisar tu caso y conversar sobre una solución.</p>
-        </div>
-        <div class="contact-actions">
-          <a class="button button-yellow" data-whatsapp href="#contacto">Contactar por WhatsApp <span>↗</span></a>
-          <a class="contact-email" data-email href="mailto:">Correo empresarial</a>
+          <article><span>01</span><div><h3>Entendemos tu necesidad</h3><p>Revisamos el proceso, el entorno y los objetivos de tu organización.</p></div></article>
+          <article><span>02</span><div><h3>Definimos la solución</h3><p>Proponemos los equipos, software e integraciones adecuados.</p></div></article>
+          <article><span>03</span><div><h3>Implementamos y verificamos</h3><p>Configuramos la solución y comprobamos su funcionamiento.</p></div></article>
+          <article><span>04</span><div><h3>Capacitamos a tu equipo</h3><p>Orientamos al personal para facilitar la adopción tecnológica.</p></div></article>
         </div>
       </div>
     </section>
@@ -149,16 +158,15 @@
 
   <footer class="site-footer">
     <div class="container footer-inner">
-      <a class="footer-brand" href="#inicio">EUBRI <span>INGENIERÍA Y SISTEMAS</span></a>
-      <span>© <span id="year"></span> EUBRI. Todos los derechos reservados.</span>
-      <a href="#inicio">Volver arriba ↑</a>
+      <a class="footer-brand" href="index.html">EUBRI <span>INGENIERÍA Y SISTEMAS</span></a>
+      <span class="footer-location">Cobertura operativa: Guadalajara, Jalisco, México</span>
+      <span>© <span data-year></span> EUBRI. Todos los derechos reservados.</span>
+      <a href="contacto.html">Contacto</a>
     </div>
   </footer>
-
-  <a class="whatsapp-float" data-whatsapp aria-label="Contactar a EUBRI por WhatsApp" href="#contacto">
+  <a class="whatsapp-float" data-whatsapp aria-label="Contactar a EUBRI por WhatsApp" href="contacto.html">
     <span aria-hidden="true">✆</span><span class="float-label">WhatsApp</span>
   </a>
-
-  <script src="script.js"></script>
+  <script src="script.js" defer></script>
 </body>
 </html>

@@ -1,0 +1,35 @@
+# Local credentials and environment files
+.env
+.env.*
+*.env
+*.env.*
+.syscom_token.json
+*.token
+*.token.json
+.tokens/
+
+# Local synchronization scripts and development tools
+scripts/
+venv/
+.venv/
+__pycache__/
+*.pyc
+
+# Operating system files
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+.DS_Store
+._*
+.Spotlight-V100/
+.Trashes/
+
+# Temporary files and local logs
+*.tmp
+*.temp
+*.bak
+*.swp
+*.swo
+*~
+*.log

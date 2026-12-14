@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="es-MX">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#102b49">
+  <meta name="description" content="Explora y cotiza equipos de biometría, control de acceso, redes y videovigilancia para empresas en Guadalajara, Jalisco.">
+  <meta name="robots" content="index, follow">
+  <title>Catálogo de Equipamiento Empresarial | EUBRI Guadalajara</title>
+  <link rel="canonical" href="https://eubri.mx/catalogo.html">
+  <meta property="og:title" content="Catálogo de Equipamiento Empresarial | EUBRI">
+  <meta property="og:description" content="Equipamiento de Hikvision, ZKTeco y Ruijie para empresas. Solicita cotización personalizada en Guadalajara, Jalisco.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://eubri.mx/catalogo.html">
+  <meta property="og:image" content="https://eubri.mx/assets/logo.webp">
+  <meta property="og:locale" content="es_MX">
+  <link rel="icon" type="image/webp" href="assets/logo.webp">
+  <link rel="stylesheet" href="styles.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ProfessionalService",
+    "name": "EUBRI Ingeniería y Sistemas",
+    "url": "https://eubri.mx/",
+    "image": "https://eubri.mx/assets/logo.webp",
+    "telephone": "+523311492540",
+    "email": "contacto@eubri.mx",
+    "address": {"@type": "PostalAddress", "addressLocality": "Guadalajara", "addressRegion": "Jalisco", "addressCountry": "MX"},
+    "areaServed": {"@type": "Place", "name": "Guadalajara, Jalisco, México"}
+  }
+  </script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="brand" href="index.html" aria-label="EUBRI, inicio"><img src="assets/logo.webp" alt="EUBRI Ingeniería y Sistemas"></a>
+      <button class="menu-toggle" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="primary-navigation">☰</button>
+      <nav class="nav-links" id="primary-navigation" aria-label="Navegación principal">
+        <a href="index.html">Inicio</a><a href="servicios.html">Servicios</a><a href="catalogo.html" aria-current="page">Catálogo</a><a class="nav-contact" href="contacto.html">Contacto</a>
+      </nav>
+    </div>
+  </header>
+  <main>
+    <section class="page-hero catalog-hero">
+      <div class="container">
+        <p class="eyebrow"><span></span> EQUIPAMIENTO EMPRESARIAL</p>
+        <h1>Catálogo de soluciones tecnológicas.</h1>
+        <p>Explora equipos para control de acceso, biometría, redes y videovigilancia. Solicita una cotización según las necesidades de tu proyecto.</p>
+      </div>
+    </section>
+    <section class="section catalog-section" aria-label="Catálogo de productos">
+      <div class="container">
+        <div class="catalog-filters">
+          <label class="catalog-search">Buscar por modelo o palabra clave
+            <input type="search" data-catalog-search placeholder="Ej. cámara IP, PRO-MA-QR" autocomplete="off">
+          </label>
+          <fieldset class="filter-group"><legend>Categoría</legend><div class="filter-options" data-category-filter></div></fieldset>
+          <fieldset class="filter-group"><legend>Marca</legend><div class="filter-options" data-brand-filter></div></fieldset>
+        </div>
+        <p class="catalog-result-count" data-catalog-count aria-live="polite">Cargando catálogo…</p>
+        <div class="product-grid" data-product-grid aria-live="polite">
+          <p class="loading-message">Cargando productos…</p>
+        </div>
+        <div class="catalog-empty" data-catalog-empty hidden>
+          <h2>No encontramos productos con esos filtros.</h2>
+          <p>Prueba con otra búsqueda o restablece los filtros.</p>
+          <button class="button button-primary" type="button" data-clear-filters>Limpiar filtros</button>
+        </div>
+        <section class="catalog-cta">
+          <div><p class="eyebrow"><span></span> COTIZACIÓN PERSONALIZADA</p><h2>¿No encuentras un producto o modelo específico?</h2>
+            <p>Envíanos mensaje para una consulta y cotización personalizada.</p></div>
+          <a class="button button-yellow" data-whatsapp-message="Hola, no encuentro un producto o modelo específico. ¿Me pueden ayudar con una consulta y cotización personalizada?" data-whatsapp href="contacto.html">Consultar por WhatsApp <span>↗</span></a>
+        </section>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer"><div class="container footer-inner">
+    <a class="footer-brand" href="index.html">EUBRI <span>INGENIERÍA Y SISTEMAS</span></a><span class="footer-location">Cobertura operativa: Guadalajara, Jalisco, México</span><span>© <span data-year></span> EUBRI. Todos los derechos reservados.</span><a href="contacto.html">Contacto</a>
+  </div></footer>
+  <a class="whatsapp-float" data-whatsapp aria-label="Contactar a EUBRI por WhatsApp" href="contacto.html"><span aria-hidden="true">✆</span><span class="float-label">WhatsApp</span></a>
+  <script src="script.js" defer></script>
+</body>
+</html>

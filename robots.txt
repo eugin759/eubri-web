@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+Disallow: /scripts/
+Disallow: /data/
+Disallow: /.github/
+
+Sitemap: https://eubri.mx/sitemap.xml

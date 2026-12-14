@@ -1,0 +1,1549 @@
+[
+  {
+    "id": "211273",
+    "modelo": "PRO-MA-QR",
+    "marca": "ZKTECO",
+    "categoria": "Biometría y Asistencia",
+    "destacado": true,
+    "titulo": "Lector Autónomo Facial y QR / 30,000 Rostros / 50,000 Usuarios / IP66 IK07 / TCP/IP Wiegand RS485 / Exterior",
+    "imagen": "assets/productos/pro-ma-qr.png",
+    "caracteristicas": [
+      "Reconocimiento facial y QR dinámico sin contacto",
+      "Capacidad para 50,000 usuarios y 30,000 rostros",
+      "Almacena hasta 500,000 eventos para auditoría",
+      "IP66 e IK07 para instalación en exteriores",
+      "Comunicación TCP/IP, Wiegand y RS485",
+      "Gestión centralizada con software ZKBio CVSecurity"
+    ]
+  },
+  {
+    "id": "159628",
+    "modelo": "F22-ID",
+    "marca": "ZKTECO",
+    "categoria": "Biometría y Asistencia",
+    "destacado": true,
+    "titulo": "Terminal Biométrica de Huella / 3,000 Huellas / 5,000 Tarjetas / Wi-Fi / Pantalla TFT 2.4″ / TCP/IP RS485 / Control 1 Puerta",
+    "imagen": "assets/productos/f22-id.png",
+    "caracteristicas": [
+      "Almacena 3,000 huellas y 5,000 tarjetas de proximidad",
+      "Algoritmo biométrico avanzado con identificación rápida y precisa",
+      "Conectividad Wi-Fi, TCP/IP y RS485 para gestión remota",
+      "Salida Wiegand para integrarse con paneles de control existentes",
+      "Funciones anti-passback y sensor de puerta integrados",
+      "Diseño ultradelgado con teclado táctil y pantalla TFT 2.4″"
+    ]
+  },
+  {
+    "id": "67778",
+    "modelo": "X7",
+    "marca": "ZKTECO",
+    "categoria": "Biometría y Asistencia",
+    "destacado": true,
+    "titulo": "Lector Biométrico de Huella y Proximidad / 500 Huellas / 500 Tarjetas / Teclado / Salida Relevador NC/NO/COM / Control de Acceso Autónomo",
+    "imagen": "assets/productos/x7.png",
+    "caracteristicas": [
+      "Capacidad de 500 huellas y 500 tarjetas de proximidad",
+      "Sensor óptico anti-rayaduras resistente al uso continuo",
+      "Verificación combinada de huella, tarjeta y contraseña",
+      "Salida de relevador NC/NO/COM de 12 V, 1 A",
+      "Programación directa desde teclado sin software adicional",
+      "Indicador audio-visual confirma cada operación registrada"
+    ]
+  },
+  {
+    "id": "176221",
+    "modelo": "PRO-FACE-X",
+    "marca": "ZKTECO",
+    "categoria": "Biometría y Asistencia",
+    "destacado": true,
+    "titulo": "Terminal Facial para Exterior / 30,000 Rostros / 50,000 Usuarios / IP68 IK04 / Reconocimiento 2.5 m (8.2 ft) / Wi-Fi",
+    "imagen": "assets/productos/pro-face-x.png",
+    "caracteristicas": [
+      "Capacidad de 50,000 usuarios y 30,000 rostros registrados",
+      "Reconocimiento facial a 2.5 m (8.2 ft) en exterior protegido",
+      "Almacena hasta 1,000,000 registros de acceso",
+      "Cámara 2 MP con algoritmo facial ZKTeco de última generación",
+      "IP68 e IK04, opera de -30 °C a 60 °C",
+      "Enrolamiento por selfie cargada desde el celular vía web"
+    ]
+  },
+  {
+    "id": "189905",
+    "modelo": "ZKG3PRO",
+    "marca": "ZKTECO",
+    "categoria": "Biometría y Asistencia",
+    "destacado": true,
+    "titulo": "Checador Biométrico / Reconocimiento Facial 12,000 Rostros / Palma Sin Contacto 6,000 Plantillas / 20,000 Huellas / 20,000 Tarjetas / CPU Quad-Core 1.4 GHz",
+    "imagen": "assets/productos/zkg3pro.png",
+    "caracteristicas": [
+      "Autenticación 3 en 1: vena, impresión y forma de palma",
+      "Reconocimiento facial para hasta 12,000 rostros registrados",
+      "Lectura sin contacto que elimina problemas de higiene",
+      "Tolerancia de ángulo de ±60 grados en la palma",
+      "CPU de cuatro núcleos a 1.4 GHz para respuesta ágil",
+      "Soporte DDNS para administración remota con BioTime Pro"
+    ]
+  },
+  {
+    "id": "220996",
+    "modelo": "DS-K1T342MFWX-E1",
+    "marca": "HIKVISION",
+    "categoria": "Biometría y Asistencia",
+    "destacado": true,
+    "titulo": "Terminal de Control de Acceso Facial / Lector MIFARE 13.56 MHz / Cámara Dual 2 MP / Pantalla Táctil 4.3\" / PoE y Wi-Fi / IP65",
+    "imagen": "assets/productos/ds-k1t342mfwx-e1.png",
+    "caracteristicas": [
+      "Reconocimiento facial con deep learning para hasta 1,500 rostros",
+      "Registro de hasta 3,000 huellas con sensor integrado",
+      "Autenticación multifactor: rostro, huella y tarjeta en un equipo",
+      "Compatible con SIP estándar para intercomunicación con videoporteros",
+      "Gestión remota mediante Hik-Connect y plataforma Teams SaaS",
+      "Rango térmico de -30 °C a 60 °C para ambientes exteriores"
+    ]
+  },
+  {
+    "id": "220997",
+    "modelo": "DS-K1T342EFWX-E1",
+    "marca": "HIKVISION",
+    "categoria": "Biometría y Asistencia",
+    "destacado": true,
+    "titulo": "Terminal de Control de Acceso / Reconocimiento Facial / PROX EM 125 kHz / Cámara 2 MP / Pantalla Táctil 4.3\" / PoE y Wi-Fi / IP65",
+    "imagen": "assets/productos/ds-k1t342efwx-e1.png",
+    "caracteristicas": [
+      "Reconocimiento facial con deep learning para 1,500 rostros",
+      "Registro de hasta 3,000 huellas dactilares por equipo",
+      "Gestión remota mediante Hik-Connect y plataforma SaaS",
+      "Protocolo SIP estándar para integración con telefonía IP",
+      "Compatible con ISAPI e ISUP 5.0 para integración",
+      "Opera de -30 °C a 60 °C en exteriores"
+    ]
+  },
+  {
+    "id": "231117",
+    "modelo": "DS-K1T344MBFWX-E1",
+    "marca": "HIKVISION",
+    "categoria": "Biometría y Asistencia",
+    "destacado": true,
+    "titulo": "Terminal Facial / Reconocimiento Facial, Huella y Tarjeta MIFARE / 3000 Rostros / 3000 Huellas / Pantalla 4.5\" / IP65 / PoE Wi-Fi",
+    "imagen": "assets/productos/ds-k1t344mbfwx-e1.png",
+    "caracteristicas": [
+      "Triple autenticación: rostro, huella dactilar y tarjeta MIFARE",
+      "Lector de huella con 3,000 plantillas para verificación rápida",
+      "Tarjetas MIFARE 13.56 MHz con cifrado mutuo no clonables",
+      "Cámara dual 2 MP con deep learning HIK-IA",
+      "Gestión centralizada en la nube con HIK-Connect Teams",
+      "IP65, PoE y Wi-Fi para instalación en exterior"
+    ]
+  },
+  {
+    "id": "233300",
+    "modelo": "DS-K1T670MFWX",
+    "marca": "HIKVISION",
+    "categoria": "Biometría y Asistencia",
+    "destacado": true,
+    "titulo": "Terminal de Control de Acceso Biométrico / Reconocimiento Facial y Huella / 6,000 Rostros / 10,000 Huellas / Pantalla Táctil 7\" / Wi-Fi / IP65",
+    "imagen": "assets/productos/ds-k1t670mfwx.png",
+    "caracteristicas": [
+      "Autenticación dual rostro y huella para mayor seguridad",
+      "Procesamiento HIK-IA con WDR para contraluz intenso",
+      "Gestión remota en la nube mediante Hik-Connect Teams",
+      "LED rojo y verde indica estado de acceso al instante",
+      "Compatible con tarjeta y código QR como factores adicionales",
+      "Resistencia IP65 para operación exterior bajo lluvia y polvo"
+    ]
+  },
+  {
+    "id": "241435",
+    "modelo": "DS-KAB673-A",
+    "marca": "HIKVISION",
+    "categoria": "Biometría y Asistencia",
+    "destacado": true,
+    "titulo": "Módulo de Detección de Alcohol / Sin Contacto / USB Type-C / Respuesta ≤ 4 s / Precisión 0.001 mg/L / Compatible MinMoe",
+    "imagen": "assets/productos/ds-kab673-a.png",
+    "caracteristicas": [
+      "Detección no invasiva por soplado, sin contacto físico",
+      "Respuesta en 4 segundos o menos por medición",
+      "Precisión de 0.001 mg/L y rango hasta 2.000 mg/L",
+      "Conexión USB Type-C plug-and-play sin configuración compleja",
+      "Integración directa con terminales faciales MinMoe DS-K1T673",
+      "Bloquea ingresos con aliento alcohólico y previene accidentes"
+    ]
+  },
+  {
+    "id": "195836",
+    "modelo": "FR1500S",
+    "marca": "ZKTECO",
+    "categoria": "Biometría y Asistencia",
+    "destacado": false,
+    "titulo": "Lector Esclavo de Huella y Proximidad / RS-485 / IP65 / Acero Inoxidable / RFID 125 kHz / ZKFinger VX10.0",
+    "imagen": "assets/productos/fr1500s.png",
+    "caracteristicas": [
+      "Comunicación RS-485 para integración con controladores de acceso",
+      "Carcasa frontal de acero inoxidable para uso en exteriores",
+      "Protección IP65 contra polvo y chorros de agua",
+      "Algoritmo ZKFinger VX10.0 con alta precisión de lectura",
+      "Compatible con tarjetas RFID de 125 kHz Access y Prox",
+      "Operación estable de -10 °C a 45 °C y 95% HR"
+    ]
+  },
+  {
+    "id": "189897",
+    "modelo": "MINI-AC-PLUS",
+    "marca": "ZKTECO",
+    "categoria": "Biometría y Asistencia",
+    "destacado": false,
+    "titulo": "Terminal de Reconocimiento Facial / 3,000 Usuarios / Pantalla Táctil 5\" / Lector Tarjetas EM / Anti-Sabotaje / TCP/IP",
+    "imagen": "assets/productos/mini-ac-plus.png",
+    "caracteristicas": [
+      "Reconocimiento facial en menos de 1 segundo por usuario",
+      "Verificación facial a distancia de hasta 2 metros",
+      "Capacidad para 3,000 usuarios y 10,000 eventos",
+      "Detección antisabotaje que rechaza fotografías y videos",
+      "Lector de tarjetas EM integrado como acceso alternativo",
+      "Comunicación TCP/IP, RS485 y Wiegand para integración"
+    ]
+  },
+  {
+    "id": "253337",
+    "modelo": "FACEKIOSKH10A",
+    "marca": "ZKTECO",
+    "categoria": "Biometría y Asistencia",
+    "destacado": false,
+    "titulo": "Terminal de Verificación Facial / Pantalla Táctil 10.1\" / Autenticación Dual Rostro-Tarjeta / Cámara Binocular 2 MP WDR / 10,000 Rostros / Android 7.1",
+    "imagen": "assets/productos/facekioskh10a.png",
+    "caracteristicas": [
+      "Autenticación facial en menos de 1 segundo por persona",
+      "Procesador ARM Cortex-A17 quad-core a 1.8 GHz",
+      "Validación por tarjeta como segundo factor de acceso",
+      "Indicadores LED bicolor para estado de salas",
+      "Conectividad TCP/IP y Wi-Fi 802.11b corporativa",
+      "Integración con sistemas de control de acceso y asistencia"
+    ]
+  },
+  {
+    "id": "204864",
+    "modelo": "LF10KITV2",
+    "marca": "ZKTECO",
+    "categoria": "Biometría y Asistencia",
+    "destacado": false,
+    "titulo": "Control de Acceso Biométrico / Lector de Huella Dactilar / Conexión LAN a PC / Relé NO/NC/COM / Botón de Salida / Indicador LED",
+    "imagen": "",
+    "caracteristicas": [
+      "Autenticación biométrica por huella de alta precisión",
+      "Conexión directa a PC mediante red LAN",
+      "Salida de relé NO/NC/COM para cerraduras",
+      "Botón de salida integrado para apertura manual",
+      "Terminal GND para conexión de tierra segura",
+      "Indicador LED de estado en panel de control"
+    ]
+  },
+  {
+    "id": "188422",
+    "modelo": "SPEEDFACEV5LP",
+    "marca": "ZKTECO",
+    "categoria": "Biometría y Asistencia",
+    "destacado": false,
+    "titulo": "Terminal Biométrica / Reconocimiento Facial y Palma / 6,000 Rostros / 3,000 Palmas / Pantalla Táctil 5″ / Anti-Falsificación",
+    "imagen": "assets/productos/speedfacev5lp.png",
+    "caracteristicas": [
+      "Reconocimiento en menos de 1 segundo sin contacto físico",
+      "Registro local de hasta 200,000 eventos de acceso",
+      "Cuatro métodos de verificación: rostro, palma, huella y QR",
+      "Comunicación TCP/IP y Wiegand bidireccional para integración",
+      "Identificación con luz visible a distancia sin detenerse",
+      "Operación higiénica sin contacto con superficies compartidas"
+    ]
+  },
+  {
+    "id": "225104",
+    "modelo": "DS-K1T670MWX-QR",
+    "marca": "HIKVISION",
+    "categoria": "Biometría y Asistencia",
+    "destacado": false,
+    "titulo": "Terminal Facial / Reconocimiento Facial 6,000 Rostros / Lector QR Físico / Pantalla Táctil 7\" / Wi-Fi / IP65 Exterior",
+    "imagen": "assets/productos/ds-k1t670mwx-qr.png",
+    "caracteristicas": [
+      "Reconocimiento facial de 6,000 rostros con Deep Learning HIK-IA",
+      "Lector QR físico de alta velocidad para pases y credenciales",
+      "Pantalla táctil de 7 pulgadas con interfaz de operación intuitiva",
+      "WDR integrado para lectura confiable en condiciones de contraluz",
+      "Wi-Fi y TCP/IP con administración remota en Hik-Connect",
+      "IP65 exterior con indicador LED rojo/verde de acceso"
+    ]
+  },
+  {
+    "id": "232087",
+    "modelo": "DS-K1T344MBWX-QRE1",
+    "marca": "HIKVISION",
+    "categoria": "Biometría y Asistencia",
+    "destacado": false,
+    "titulo": "Terminal Facial / Lector QR Físico / 3,000 Rostros / Tarjetas MIFARE 13.56 MHz / Pantalla Táctil 4.5\" / IP65 / PoE y Wi-Fi",
+    "imagen": "assets/productos/ds-k1t344mbwx-qre1.png",
+    "caracteristicas": [
+      "Lector QR físico independiente con lectura en milisegundos",
+      "Cámara dual 2 MP con deep learning HIK-IA",
+      "Capacidad de 3,000 rostros y tarjetas MIFARE 13.56 MHz",
+      "Gestión remota en la nube mediante Hik-Connect Teams",
+      "Pantalla táctil LCD de 4.5 pulgadas para operación local",
+      "IP65 con PoE y Wi-Fi para instalación en exterior"
+    ]
+  },
+  {
+    "id": "195201",
+    "modelo": "DS-KAB6-ZU1",
+    "marca": "HIKVISION",
+    "categoria": "Biometría y Asistencia",
+    "destacado": false,
+    "titulo": "Soporte de Montaje / Para Terminales de Reconocimiento Facial / Torniquetes de Cualquier Marca / Aluminio AL-6061 / 196 mm de Altura",
+    "imagen": "assets/productos/ds-kab6-zu1.png",
+    "caracteristicas": [
+      "Compatible con torniquetes de cualquier marca y modelo",
+      "Soporta terminales faciales térmicas y series múltiples",
+      "Fabricado en aleación de aluminio AL-6061 de alta rigidez",
+      "Instalación sencilla y versátil sobre torniquete existente",
+      "Diseño estético y moderno que integra el terminal",
+      "Dimensiones de 100 × 100 × 196 mm y 5.5 kg"
+    ]
+  },
+  {
+    "id": "199728",
+    "modelo": "DS-K1T343MWX",
+    "marca": "HIKVISION",
+    "categoria": "Biometría y Asistencia",
+    "destacado": false,
+    "titulo": "Terminal de Reconocimiento Facial / Pantalla Táctil 4.3\" / 1,500 Rostros / 3,000 Tarjetas / Wi-Fi / Lector QR / Videoportero / Detección de Cubrebocas",
+    "imagen": "assets/productos/ds-k1t343mwx.png",
+    "caracteristicas": [
+      "Cámara gran angular de 2 MP con detección facial precisa",
+      "Almacenamiento de 150,000 eventos para auditoría completa",
+      "Gestión en la nube con Hik-Connect Teams hasta 100 empleados",
+      "Protocolo SIP estándar para integración con centrales telefónicas",
+      "Cumplimiento con la Ley Federal del Trabajo en registro",
+      "Sincronización automática de usuarios por áreas y sucursales"
+    ]
+  },
+  {
+    "id": "237090",
+    "modelo": "DS-K1T321EFWX-B/S",
+    "marca": "HIKVISION",
+    "categoria": "Biometría y Asistencia",
+    "destacado": false,
+    "titulo": "Terminal Facial / Pantalla 2.4\" / Cámara Gran Angular 2 MP / Wi-Fi / Batería 3,000 mAh / 500 Rostros / Lector PROX EM",
+    "imagen": "",
+    "caracteristicas": [
+      "Reconocimiento facial de 0.3 a 1.5 m con cámara 2 MP",
+      "Algoritmo deep learning para mayor precisión de identificación",
+      "Batería de respaldo 3,000 mAh con hasta 3 horas",
+      "Capacidad para 500 rostros, 3,000 huellas y 3,000 tarjetas",
+      "Administración en nube con Hik-Connect Teams gratuito",
+      "Chequeo de asistencia por app con ubicación GPS"
+    ]
+  },
+  {
+    "id": "172096",
+    "modelo": "INBIO460L",
+    "marca": "ZKTECO",
+    "categoria": "Control de Acceso",
+    "destacado": false,
+    "titulo": "Controlador de Acceso / 4 Puertas / 3,000 Huellas / 30,000 Tarjetas / TCP/IP / Wiegand Multiformato / Gabinete Metálico / Fuente 12V 5A",
+    "imagen": "assets/productos/inbio460l.png",
+    "caracteristicas": [
+      "Administra hasta 4 puertas con control por horarios",
+      "Almacena 100,000 eventos y expande memoria hasta 32 GB",
+      "Compatible con hasta 8 lectores F12 para verificación",
+      "Métodos combinables: huella más tarjeta con lector F12",
+      "Anti-passback y verificación multiusuario para mayor control",
+      "Incluye 4 relevadores para chapas y 4 auxiliares"
+    ]
+  },
+  {
+    "id": "93292",
+    "modelo": "INBIO-460PRO-20K",
+    "marca": "ZKTECO",
+    "categoria": "Control de Acceso",
+    "destacado": false,
+    "titulo": "Controlador de Acceso / 4 Puertas / 20,000 Huellas / 30,000 Tarjetas / ADMS Push / TCP/IP / Gabinete y Fuente 12V 5A",
+    "imagen": "assets/productos/inbio-460pro-20k.png",
+    "caracteristicas": [
+      "Capacidad de 20,000 huellas y 30,000 tarjetas registradas",
+      "Almacena 100,000 eventos, expandible a 32 GB por SD",
+      "Cuatro salidas de relevador NC/NO/COM para puertas",
+      "Sincronización automática de datos con tecnología ADMS Push",
+      "Compatible con software web zkbiocvsecurity para gestión integral",
+      "Verificación combinada de huella y tarjeta con lector F12"
+    ]
+  },
+  {
+    "id": "88653",
+    "modelo": "INBIO-260PRO-20K",
+    "marca": "ZKTECO",
+    "categoria": "Control de Acceso",
+    "destacado": false,
+    "titulo": "Controlador de Acceso / 2 Puertas / 20,000 Huellas / 30,000 Tarjetas / ADMS Push / TCP/IP / Gabinete Metálico / Fuente 12V 5A",
+    "imagen": "assets/productos/inbio-260pro-20k.png",
+    "caracteristicas": [
+      "Capacidad de 20,000 huellas y 30,000 tarjetas registradas",
+      "Firmware push con sincronización automática de datos",
+      "Memoria de eventos expandible hasta 32 GB por SD",
+      "Soporta hasta 4 lectores biométricos y de largo alcance",
+      "Compatible con zkBioSecurity 3.0 y zkBioCVSecurity web",
+      "Gabinete metálico con fuente 12V/5A y cargador incluidos"
+    ]
+  },
+  {
+    "id": "172095",
+    "modelo": "INBIO260L",
+    "marca": "ZKTECO",
+    "categoria": "Control de Acceso",
+    "destacado": false,
+    "titulo": "Controlador de Acceso / 2 Puertas / 3,000 Huellas / 30,000 Tarjetas / Hasta 4 Lectores F12 / TCP/IP / Gabinete y Fuente 12V 5A",
+    "imagen": "assets/productos/inbio260l.png",
+    "caracteristicas": [
+      "Capacidad para 3,000 huellas y 30,000 tarjetas",
+      "Memoria de eventos expandible hasta 32 GB vía SD",
+      "Control de 2 puertas con hasta 4 lectores F12",
+      "Lector F12 de huella y proximidad para exterior",
+      "Registro de huellas con lector USB ZK9500",
+      "Compatible con ZKBioCVAccess y ZKBioCVSecurity"
+    ]
+  },
+  {
+    "id": "141156",
+    "modelo": "INBIO160PRO20K",
+    "marca": "ZKTECO",
+    "categoria": "Control de Acceso",
+    "destacado": false,
+    "titulo": "Controlador de Acceso / 1 Puerta / 20,000 Huellas / 30,000 Tarjetas / TCP/IP / ADMS Push / Gabinete Metálico",
+    "imagen": "assets/productos/inbio160pro20k.png",
+    "caracteristicas": [
+      "Sincronización automática de datos mediante firmware push",
+      "Almacena hasta 100,000 eventos con registro histórico",
+      "Memoria expandible por tarjeta SD hasta 32 GB",
+      "Gestión integral con ZKBio CVSecurity basado en web",
+      "Control por horarios, puertas y niveles de acceso",
+      "Gabinete metálico y fuente 12 VCC / 5 A incluida"
+    ]
+  },
+  {
+    "id": "224852",
+    "modelo": "EC10B",
+    "marca": "ZKTECO",
+    "categoria": "Control de Acceso",
+    "destacado": false,
+    "titulo": "Controlador de Elevadores IP / 10 Pisos Expandible a 58 / 3,000 Huellas / 30,000 Tarjetas / TCP/IP / RS485",
+    "imagen": "assets/productos/ec10b.png",
+    "caracteristicas": [
+      "Control de 10 pisos expandible a 58 con módulos EX16",
+      "Verificación por huella digital, tarjeta de proximidad o contraseña",
+      "Capacidad para 3,000 huellas y 30,000 tarjetas de usuario",
+      "Registro de 100,000 eventos para auditoría de accesos",
+      "Restricción de acceso por fechas y horarios específicos",
+      "Comunicación TCP/IP y RS485 para integración con sistemas"
+    ]
+  },
+  {
+    "id": "210627",
+    "modelo": "DS-KIS604-P(C)",
+    "marca": "HIKVISION",
+    "categoria": "Control de Acceso",
+    "destacado": false,
+    "titulo": "Videoportero IP / Kit PoE / Cámara 1080p / IR 3 m (9.8 ft) / Visión 129° / MIFARE / IP65 IK08 / 2 Puertas",
+    "imagen": "assets/productos/ds-kis604-p-c.png",
+    "caracteristicas": [
+      "Apertura remota de puertas mediante app Hik-Connect",
+      "Cámara 1080p con visión nocturna IR de 3 m",
+      "Ángulo de visión ultra amplio de 129°",
+      "Lector MIFARE integrado para acceso con tarjeta",
+      "Control simultáneo de hasta 2 puertas independientes",
+      "Audio bidireccional para comunicación clara con visitantes"
+    ]
+  },
+  {
+    "id": "231937",
+    "modelo": "DS-KH6350-WTE1",
+    "marca": "HIKVISION",
+    "categoria": "Control de Acceso",
+    "destacado": false,
+    "titulo": "Monitor IP / Pantalla Táctil 7 Pulgadas / 1024 x 600 Píxeles / Wi-Fi 2.4 GHz / PoE 802.3af / Audio Bidireccional",
+    "imagen": "assets/productos/ds-kh6350-wte1.png",
+    "caracteristicas": [
+      "Pantalla táctil de 7 pulgadas con bisel 50% más delgado",
+      "Resolución 1024 x 600 píxeles para visualización clara",
+      "Wi-Fi 2.4 GHz y puerto RJ-45 10/100 Mbps",
+      "Alimentación 12 VCD o PoE 802.3af con un solo cable",
+      "Audio bidireccional con micrófono y bocina de alta fidelidad",
+      "Soporte Hik-Connect P2P para llamadas a la aplicación"
+    ]
+  },
+  {
+    "id": "231119",
+    "modelo": "DS-K1T344EBFWX-E1",
+    "marca": "HIKVISION",
+    "categoria": "Control de Acceso",
+    "destacado": false,
+    "titulo": "Terminal Facial / Reconocimiento Facial / Huella Dactilar / Tarjeta PROX EM 125 kHz / 3000 Rostros / 3000 Huellas / Pantalla 4.5″ / IP65 / PoE Wi-Fi",
+    "imagen": "assets/productos/ds-k1t344ebfwx-e1.png",
+    "caracteristicas": [
+      "Triple autenticación: rostro, huella y tarjeta en un equipo",
+      "Lector de huellas con capacidad para 3,000 plantillas",
+      "Compatible con tarjetas PROX EM de 125 kHz existentes",
+      "Cámara dual de 2 MP con análisis Deep Learning HIK-IA",
+      "Gestión remota en la nube mediante Hik-Connect Teams",
+      "Resistencia IP65 con PoE y Wi-Fi para instalación exterior"
+    ]
+  },
+  {
+    "id": "222309",
+    "modelo": "MPA4MPSU",
+    "marca": "HONEYWELL",
+    "categoria": "Control de Acceso",
+    "destacado": false,
+    "titulo": "Controlador de Acceso IP / 4 Puertas / Caja Metálica con Fuente y Batería / OSDP v2 / Wiegand / PoE+ / UL 294",
+    "imagen": "assets/productos/mpa4mpsu.png",
+    "caracteristicas": [
+      "Gestiona hasta 4 puertas desde un solo panel IP",
+      "Soporta 8 lectores OSDP v2 o 4 Wiegand de entrada",
+      "Incluye caja metálica, fuente y batería 12 V 7 Ah",
+      "Entrada FACP libera puertas automáticamente ante incendio",
+      "Buffer de 100,000 tarjetas y eventos en modo independiente",
+      "Administración vía navegador web, MAXPRO Cloud o WIN-PAK"
+    ]
+  },
+  {
+    "id": "226066",
+    "modelo": "MPA2MPSU",
+    "marca": "HONEYWELL",
+    "categoria": "Control de Acceso",
+    "destacado": false,
+    "titulo": "Panel de Control de Acceso / 2 Puertas / 4 Lectores / PoE / OSDP v2 y Wiegand / Ethernet RS-485 USB-C / UL 294",
+    "imagen": "assets/productos/mpa2mpsu.png",
+    "caracteristicas": [
+      "Controla 2 puertas y 4 lectores con un solo panel",
+      "Expandible a 36 puertas y 72 lectores por RS-485",
+      "Lectores Wiegand y OSDP v2 combinables en la misma instalación",
+      "Entrada FACP libera todas las puertas en emergencia",
+      "Cifrado AES de 256 bits y TLS 1.2 al host",
+      "Gestión desde navegador web, MAXPRO Cloud o WIN-PAK"
+    ]
+  },
+  {
+    "id": "202718",
+    "modelo": "MPA1P",
+    "marca": "HONEYWELL",
+    "categoria": "Control de Acceso",
+    "destacado": false,
+    "titulo": "Controlador de Acceso Edge / 1 Puerta / 2 Lectores OSDP / PoE 802.3af / Bluetooth 4.1 / Expandible a 16 Puertas",
+    "imagen": "assets/productos/mpa1p.png",
+    "caracteristicas": [
+      "2 lectores OSDP v2 con cifrado AES de 128 bits",
+      "Expandible a 16 puertas y 32 lectores mediante EVL",
+      "Alimentación PoE 802.3af clase 3 o 12 VCC",
+      "Comisionamiento por Bluetooth 4.1 con app Device Utility",
+      "Administración por MaxPRO Cloud o servidor web embebido",
+      "Base de datos para 10,000 tarjetas y 25,000 eventos"
+    ]
+  },
+  {
+    "id": "67164",
+    "modelo": "NXD1",
+    "marca": "HONEYWELL",
+    "categoria": "Control de Acceso",
+    "destacado": false,
+    "titulo": "Tarjeta Expansora de Control de Acceso / 1 Puerta / Hasta 2 Lectoras / 4 Entradas y 4 Salidas / Compatible NX1P y NX1MPS",
+    "imagen": "assets/productos/nxd1.png",
+    "caracteristicas": [
+      "Expande el sistema de 1 a 2 o 3 puertas",
+      "Admite hasta 2 lectoras por puerta, en ambos sentidos",
+      "Integra 4 entradas y 4 salidas para dispositivos auxiliares",
+      "Compatible con controladores NX1P y NX1MPS de la familia",
+      "Se instala dentro del gabinete en minutos, sin software",
+      "Administración centralizada desde la plataforma web NetAXS-123"
+    ]
+  },
+  {
+    "id": "217368",
+    "modelo": "PRO42IC",
+    "marca": "HONEYWELL",
+    "categoria": "Control de Acceso",
+    "destacado": false,
+    "titulo": "Controlador de Acceso / Hasta 34 Puertas / 100,000 Tarjetas / RS485 y Ethernet / OSDP y Wiegand / WIN-PAK",
+    "imagen": "",
+    "caracteristicas": [
+      "Escala hasta 34 puertas con 16 módulos RS485",
+      "Almacena 100,000 tarjetas y más de 50,000 transacciones",
+      "Ethernet cifrado TLS 1.2/1.1 con control 802.1x",
+      "Compatible con lectores OSDP bidireccional cifrado y Wiegand",
+      "Administración centralizada desde WIN-PAK 4.9 o superior",
+      "Plataforma Mercury Series 3 para pared o rack 19\""
+    ]
+  },
+  {
+    "id": "231825",
+    "modelo": "DS-2DP0836ZIX-D2",
+    "marca": "HIKVISION",
+    "categoria": "Videovigilancia IP",
+    "destacado": false,
+    "titulo": "Cámara PTZ IP Panorámica / 4 Megapixel / 4 Lentes 360° / Zoom 40x / IR 250 m (820.2 ft) / IP67 IK10 / Autoseguimiento",
+    "imagen": "assets/productos/ds-2dp0836zix-d2.png",
+    "caracteristicas": [
+      "Tecnología DarkFighter con iluminación mínima de 0.0001 lux",
+      "Doble sensor CMOS progresivo 1/1.8\" para imagen nítida",
+      "Paneo continuo 360° con velocidad preset de 240°/s",
+      "Deep learning para captura de rostros y conteo",
+      "Detección de cruce de línea, intrusión y abandono",
+      "Alarmas configurables para respuesta ante eventos"
+    ]
+  },
+  {
+    "id": "243746",
+    "modelo": "DS-7632NXI-K2/16P(E)",
+    "marca": "HIKVISION",
+    "categoria": "Videovigilancia IP",
+    "destacado": false,
+    "titulo": "NVR / 32 Canales IP / 12 MP 4K / 16 Puertos PoE+ / AcuSense / Reconocimiento Facial / HDMI 4K / PoE 300 m (984.3 ft)",
+    "imagen": "assets/productos/ds-7632nxi-k2-16p-e.png",
+    "caracteristicas": [
+      "Compresión H.265+ reduce almacenamiento y ancho de banda",
+      "Presupuesto PoE de 200 W para cámaras y accesorios",
+      "Filtra falsas alarmas distinguiendo personas y vehículos",
+      "Búsqueda inteligente AcuSearch localiza eventos por atributos",
+      "Dos bahías HDD admiten hasta 16 TB cada una",
+      "Audio bidireccional y alarmas 16/4 para integración"
+    ]
+  },
+  {
+    "id": "257191",
+    "modelo": "DS-2CD1143G3-LIUF",
+    "marca": "HIKVISION",
+    "categoria": "Videovigilancia IP",
+    "destacado": false,
+    "titulo": "Cámara Domo IP / 4 Megapixel / Lente 2.8 mm / Smart IR 30 m (98.4 ft) / WDR 120 dB / IP67 e IK10 / H.265+ / PoE / ONVIF",
+    "imagen": "assets/productos/ds-2cd1143g3-liuf.png",
+    "caracteristicas": [
+      "Smart Hybrid Light 3.0 con IR invisible, luz blanca o ambas según escena",
+      "Detección inteligente de humanos y vehículos para reducir falsas alarmas",
+      "Audio bidireccional integrado para comunicación remota en sitio",
+      "Iluminación mínima 0.003 lux para video a color en condiciones de oscuridad",
+      "Compresión H.265+ que reduce hasta un 50% el consumo de ancho de banda y almacenamiento",
+      "Alimentación PoE para instalación con un solo cable de red"
+    ]
+  },
+  {
+    "id": "221903",
+    "modelo": "DS-2CD1043G2-LIU(F)",
+    "marca": "HIKVISION",
+    "categoria": "Videovigilancia IP",
+    "destacado": false,
+    "titulo": "Cámara Bala IP / 4 Megapixel / Dual Light 30 m (98.4 ft) / Lente 2.8 mm 98° / Micrófono Integrado / IP67",
+    "imagen": "assets/productos/ds-2cd1043g2-liu-f.png",
+    "caracteristicas": [
+      "Doble iluminación IR y luz blanca hasta 30 m",
+      "Imagen a color 24/7 con luz blanca integrada",
+      "Detección de personas y vehículos AcuSense Lite",
+      "Micrófono integrado para audio en tiempo real",
+      "Compresión H.265 que reduce ancho de banda",
+      "PoE 802.3af y Micro SD hasta 512 GB"
+    ]
+  },
+  {
+    "id": "221572",
+    "modelo": "DS-2CD1063G2-LIU",
+    "marca": "HIKVISION",
+    "categoria": "Videovigilancia IP",
+    "destacado": false,
+    "titulo": "Cámara Bala IP / 6 Megapixel / Lente 2.8 mm / Dual Light 30 m (98.4 ft) / Micrófono Integrado / IP67",
+    "imagen": "assets/productos/ds-2cd1063g2-liu.png",
+    "caracteristicas": [
+      "Resolución 6 MP (3200 x 1800) para identificar detalles finos",
+      "Dual Light con IR y luz blanca de 30 m",
+      "Micrófono integrado para captura de audio en sitio",
+      "AcuSense Lite clasifica personas y vehículos",
+      "Compresión H.265+ optimiza ancho de banda y almacenamiento",
+      "IP67 con operación de -30 °C a 60 °C"
+    ]
+  },
+  {
+    "id": "257194",
+    "modelo": "DS-2CD1343G3-LIUF",
+    "marca": "HIKVISION",
+    "categoria": "Videovigilancia IP",
+    "destacado": false,
+    "titulo": "Cámara Turret IP / 4 Megapixel / Lente Fijo 2.8 mm / Dual Light 30 m (98.4 ft) / AcuSense Lite / Micrófono Integrado / PoE / IP67",
+    "imagen": "assets/productos/ds-2cd1343g3-liuf.png",
+    "caracteristicas": [
+      "Compresión H.265+ reduce ancho de banda y almacenamiento",
+      "WDR 120 dB equilibra escenas con alto contraste",
+      "Almacenamiento local microSD hasta 512 GB",
+      "Ángulo de visión horizontal de 98° amplía cobertura",
+      "Compatible con ONVIF para integración con otros sistemas",
+      "Rango operativo de -30 °C a 60 °C"
+    ]
+  },
+  {
+    "id": "246339",
+    "modelo": "DS-2CD1367G3-LIUF",
+    "marca": "HIKVISION",
+    "categoria": "Videovigilancia IP",
+    "destacado": false,
+    "titulo": "Cámara Turret IP / 6 Megapixel / Dual Light 30 m (98.4 ft) / Lente 2.8 mm 109° / Micrófono Integrado / IP67",
+    "imagen": "assets/productos/ds-2cd1367g3-liuf.png",
+    "caracteristicas": [
+      "Resolución 6 MP (3200 x 1800) para máximo detalle",
+      "ColorVu: imagen a color con luz blanca inteligente",
+      "AcuSense Lite detecta personas y vehículos por IA",
+      "Dual Light: IR y luz blanca de 30 m",
+      "WDR 120 dB para contraluces y escenas complejas",
+      "Micrófono integrado, PoE 802.3af y Micro SD 512 GB"
+    ]
+  },
+  {
+    "id": "254315",
+    "modelo": "ACUKIT2CAM",
+    "marca": "HIKVISION",
+    "categoria": "Videovigilancia IP",
+    "destacado": false,
+    "titulo": "Kit Videovigilancia / NVR 12 MP / 8 Canales / 8 Puertos PoE+ / Cámara 4 MP / Dual Light 30 m (98.4 ft) / IP67",
+    "imagen": "assets/productos/acukit2cam.png",
+    "caracteristicas": [
+      "Tecnología AcuSense distingue personas y vehículos con precisión",
+      "Ocho puertos PoE+ integrados con 80 W de presupuesto total",
+      "Cámaras 4 MP con ColorVu 3.0 y lente f/1.0",
+      "Iluminación dual: 30 m IR y 30 m luz blanca",
+      "Micrófono integrado para captura de audio en cada cámara",
+      "Carcasa IP67 resistente para instalación exterior"
+    ]
+  },
+  {
+    "id": "210632",
+    "modelo": "DS-2CD2347G2P-LSU/SL(C)",
+    "marca": "HIKVISION",
+    "categoria": "Videovigilancia IP",
+    "destacado": false,
+    "titulo": "Cámara Turret IP / 4 Megapíxel / Doble Lente 2.8 mm / 180° / Color 24/7 / Luz Blanca 30 m (98.4 ft) / PoE / IP67",
+    "imagen": "assets/productos/ds-2cd2347g2p-lsu-sl-c.png",
+    "caracteristicas": [
+      "Iluminación mínima 0.0005 lux para entornos oscuros",
+      "WDR 130 dB equilibra escenas de alto contraste",
+      "Detección AcuSense de movimiento, cruce e intrusión",
+      "Micrófono y altavoz integrados para audio bidireccional",
+      "Alarma con luz estroboscópica y audio personalizable",
+      "PoE 802.3af y microSD de hasta 512 GB"
+    ]
+  },
+  {
+    "id": "242189",
+    "modelo": "DS-7732NXI-K4(E)",
+    "marca": "HIKVISION",
+    "categoria": "Videovigilancia IP",
+    "destacado": false,
+    "titulo": "NVR / 32 Canales IP / 4K (12 MP) / AcuSense / Reconocimiento Facial 50,000 / 4 Bahías HDD 16 TB / HDMI 4K",
+    "imagen": "assets/productos/ds-7732nxi-k4-e.png",
+    "caracteristicas": [
+      "Compresión H.265+ reduce ancho de banda y almacenamiento",
+      "AcuSense distingue personas y vehículos, evita falsas alarmas",
+      "Reconocimiento facial de hasta 50,000 rostros registrados",
+      "Cuatro bahías HDD con hasta 16 TB por unidad",
+      "Acceso remoto desde Android, iPhone e iPad vía Hik-Connect",
+      "Salidas HDMI 4K y VGA independientes para monitoreo dual"
+    ]
+  },
+  {
+    "id": "218943",
+    "modelo": "XD-14CSL",
+    "marca": "EPCOM",
+    "categoria": "Videovigilancia IP",
+    "destacado": false,
+    "titulo": "Cámara Domo IP / 4 Megapixel / Lente 2.8 mm / ColorVu / Luz Blanca 30 m (98.4 ft) / PoE / IP67 IK08",
+    "imagen": "assets/productos/xd-14csl.png",
+    "caracteristicas": [
+      "Sensor 4 MP con resolución de 2560 x 1440 píxeles",
+      "ColorVu: imagen a color con solo 0.001 lux",
+      "Luz blanca integrada con alcance de 30 m (98.4 ft)",
+      "AcuSense distingue personas y vehículos con precisión",
+      "H.265+ reduce ancho de banda y espacio de almacenamiento",
+      "IP67 e IK08 antivandálico, opera de -30 a 60 °C"
+    ]
+  },
+  {
+    "id": "200319",
+    "modelo": "XD41H",
+    "marca": "EPCOM",
+    "categoria": "Videovigilancia IP",
+    "destacado": false,
+    "titulo": "Cámara Domo IP / 4 Megapixel / Lente 2.8 mm / IR 30 m (98.4 ft) / IP67 IK10 / PoE / WDR 120 dB",
+    "imagen": "assets/productos/xd41h.png",
+    "caracteristicas": [
+      "Sensor CMOS 4 MP con resolución 2560 x 1440",
+      "Visión nocturna IR hasta 30 m (98.4 ft) con Smart IR",
+      "WDR 120 dB para contraluces y escenas de alto contraste",
+      "Compresión H.265+ reduce ancho de banda y almacenamiento",
+      "Carcasa metálica IP67 e IK10 antivandálica para exterior",
+      "Alimentación PoE 802.3af o 12 VCC con bajo consumo"
+    ]
+  },
+  {
+    "id": "207946",
+    "modelo": "EP745J",
+    "marca": "EPCOM",
+    "categoria": "Videovigilancia IP",
+    "destacado": false,
+    "titulo": "Sistema de Cámara de Reversa Inalámbrico / Monitor Táctil 7\" / Resolución 800x480 / Visión Nocturna 20 m (65.6 ft) / Alcance 200 m (656 ft) / IP67",
+    "imagen": "assets/productos/ep745j.png",
+    "caracteristicas": [
+      "Transmisión digital 2.4 GHz con antenas de 5 dBi sin interferencias",
+      "Grabación continua o por eventos en SD hasta 128 GB con protección por contraseña",
+      "Cámara CMOS infrarroja con 11 LEDs para visión nocturna efectiva",
+      "Certificación IP67 y ECE-R10 para resistencia extrema al agua y polvo",
+      "Alimentación dual 12/24 VCC compatible con diversos vehículos de trabajo",
+      "Expansión hasta 4 cámaras para cobertura visual completa del entorno"
+    ]
+  },
+  {
+    "id": "209960",
+    "modelo": "HC35W45R2",
+    "marca": "HONEYWELL",
+    "categoria": "Videovigilancia IP",
+    "destacado": false,
+    "titulo": "Cámara Domo IP / 5 Megapixel / Lente Motorizado 2.7-13.5 mm / IR 50 m (164 ft) / WDR 120 dB / IP67 IK10 / PoE",
+    "imagen": "assets/productos/hc35w45r2.png",
+    "caracteristicas": [
+      "Lente motorizado 2.7-13.5 mm con ajuste remoto desde NVR",
+      "IR inteligente de 50 m con cuatro luces infrarrojas",
+      "WDR real de 120 dB con compensación BLC/HLC",
+      "Audio bidireccional G.711 y alarmas 1 entrada/1 salida",
+      "Compresión H.265 con Smart Codec para menor ancho de banda",
+      "Analíticas avanzadas: conteo de personas y detección SMD"
+    ]
+  },
+  {
+    "id": "211899",
+    "modelo": "HC35WZ2R25",
+    "marca": "HONEYWELL",
+    "categoria": "Videovigilancia IP",
+    "destacado": false,
+    "titulo": "PTZ IP / 2 Megapixel / Zoom Óptico 25x / IR 150 m (492.1 ft) / WDR 120 dB / IP67 / IK10 / PoE+",
+    "imagen": "assets/productos/hc35wz2r25.png",
+    "caracteristicas": [
+      "Zoom óptico 25x con enfoque automático de 5-125 mm",
+      "IR inteligente hasta 150 m para vigilancia nocturna continua",
+      "Conteo de personas y detección de intrusión embebidos",
+      "Giro panorámico 360° continuo e inclinación de -10° a +90°",
+      "WDR 120 dB y Smart Codec H.265 para grabación eficiente",
+      "PoE+ 802.3at clase 4 simplifica instalación y cableado"
+    ]
+  },
+  {
+    "id": "209985",
+    "modelo": "HC35WB8R2",
+    "marca": "HONEYWELL",
+    "categoria": "Videovigilancia IP",
+    "destacado": false,
+    "titulo": "Cámara Bala IP / 8 Megapixel / Lente Motorizado 2.7-13.5 mm / IR 60 m (196.9 ft) / WDR 120 dB / IP67 IK10 / NDAA",
+    "imagen": "assets/productos/hc35wb8r2.png",
+    "caracteristicas": [
+      "Sensor 8 MP UHD 3840x2160 a 30 fps con H.265",
+      "Zoom motorizado 2.7-13.5 mm ajustable de forma remota",
+      "Analíticos embebidos: conteo de personas, merodeo e intrusión",
+      "WDR 120 dB y 3D DNR contra escenas de alto contraste",
+      "Audio bidireccional y entrada/salida de alarma integradas",
+      "Alimentación PoE 802.3af o 12 VCC con instalación flexible"
+    ]
+  },
+  {
+    "id": "215362",
+    "modelo": "HC35WB5R3",
+    "marca": "HONEYWELL",
+    "categoria": "Videovigilancia IP",
+    "destacado": false,
+    "titulo": "Cámara Bala IP / 5 Megapixel / Lente 2.8 mm / IR 50 m (164 ft) / WDR 120 dB / IP67 IK10 / PoE",
+    "imagen": "assets/productos/hc35wb5r3.png",
+    "caracteristicas": [
+      "Resolución 5 MP a 30 fps con detalle superior",
+      "IR inteligente de 50 m con cuatro luces infrarrojas",
+      "WDR real de 120 dB para escenas de alto contraste",
+      "Conteo de personas y SMD para analítica operativa",
+      "Audio bidireccional para comunicación remota en sitio",
+      "Chasis de aluminio IP67 e IK10 con alimentación PoE"
+    ]
+  },
+  {
+    "id": "209962",
+    "modelo": "HC35W48R2",
+    "marca": "HONEYWELL",
+    "categoria": "Videovigilancia IP",
+    "destacado": false,
+    "titulo": "Cámara Domo IP / 8 Megapixel UHD / Lente Varifocal Motorizado 2.7-13.5 mm / IR 50 m (164 ft) / IP67 IK10 / PoE",
+    "imagen": "assets/productos/hc35w48r2.png",
+    "caracteristicas": [
+      "Sensor CMOS 8 MP UHD a 30 fps con H.265",
+      "Zoom motorizado 2.7-13.5 mm ajustable desde el NVR",
+      "IR inteligente de 50 m con filtro ICR",
+      "WDR 120 dB y 3D DNR para alto contraste",
+      "Conteo de personas, merodeo y detección de intrusión",
+      "Carcasa IK10 antivandálica con PoE 802.3af y audio"
+    ]
+  },
+  {
+    "id": "198021",
+    "modelo": "HC60WB5R5",
+    "marca": "HONEYWELL",
+    "categoria": "Videovigilancia IP",
+    "destacado": false,
+    "titulo": "Cámara Bala IP / 5 Megapixel / Lente Motorizado 5-50 mm / IR 60 m (196.9 ft) / IP67 IK10 NEMA 4X / PoE+ / NDAA",
+    "imagen": "assets/productos/hc60wb5r5.png",
+    "caracteristicas": [
+      "Sensor CMOS 1/2.8\" de 5 MP a 30 fps",
+      "Lente varifocal motorizado 5-50 mm con enfoque remoto",
+      "IR inteligente hasta 60 m para perímetros y accesos",
+      "Calentador integrado opera de -40 °C a 60 °C",
+      "WDR 120 dB y analíticos de rostro, intrusión y merodeo",
+      "Alimentación PoE+ IEEE 802.3at clase 4 o 12 VCC"
+    ]
+  },
+  {
+    "id": "226225",
+    "modelo": "RG-EW300N",
+    "marca": "RUIJIE",
+    "categoria": "Redes Empresariales",
+    "destacado": false,
+    "titulo": "Router Inalámbrico / Wi-Fi 4 N300 / 2 Antenas 5 dBi / 1 WAN + 3 LAN / Cobertura 30 m (98.4 ft)",
+    "imagen": "assets/productos/rg-ew300n.png",
+    "caracteristicas": [
+      "Cuatro modos de operación: router, AP, repetidor y WISP",
+      "Gestión remota mediante app Ruijie Reyee y plataforma cloud",
+      "Soporta hasta 16 usuarios concurrentes en redes pequeñas",
+      "Compatible con estándares 802.11n y versiones anteriores",
+      "Configuración web y móvil para ajustes de red",
+      "Control de usuarios y ancho de banda para WISP"
+    ]
+  },
+  {
+    "id": "217849",
+    "modelo": "RG-RAP2260",
+    "marca": "RUIJIE",
+    "categoria": "Redes Empresariales",
+    "destacado": false,
+    "titulo": "Punto de Acceso Wi-Fi 6 / AX3000 2.97 Gbps / Doble Banda 2x2 MU-MIMO / 512 Usuarios / 2.5G PoE / Techo o Pared",
+    "imagen": "assets/productos/rg-rap2260.png",
+    "caracteristicas": [
+      "Wi-Fi 6 AX3000 con 2.97 Gbps y 160 MHz",
+      "Puerto 2.5G PoE evita cuello de botella en uplink",
+      "Soporta hasta 512 usuarios simultáneos en alta densidad",
+      "Gestión gratuita en la nube sin controlador local",
+      "Modos AP, router, mesh y repetidor universal",
+      "Montaje en techo o pared con alimentación PoE"
+    ]
+  },
+  {
+    "id": "211697",
+    "modelo": "RG-EW300PRO",
+    "marca": "RUIJIE",
+    "categoria": "Redes Empresariales",
+    "destacado": false,
+    "titulo": "Router Inalámbrico / Wi-Fi 4 N300 / 4 Antenas 5 dBi / 1 WAN + 3 LAN / Modos Router, AP, Repetidor y WISP",
+    "imagen": "assets/productos/rg-ew300pro.png",
+    "caracteristicas": [
+      "Wi-Fi 4 N300 con 300 Mbps en 2.4 GHz",
+      "Cuatro antenas de 5 dBi con amplificadores FEM",
+      "Cuatro modos: router, AP, repetidor y WISP",
+      "Gestión en la nube gratuita de por vida",
+      "Configuración en 2 minutos desde la app móvil",
+      "Soporta hasta 16 usuarios concurrentes simultáneos"
+    ]
+  },
+  {
+    "id": "203964",
+    "modelo": "RG-RAP2260(G)",
+    "marca": "RUIJIE",
+    "categoria": "Redes Empresariales",
+    "destacado": false,
+    "titulo": "Punto de Acceso Wi-Fi 6 / 1.7 Gbps / 512 Usuarios / Doble Banda / MU-MIMO 2x2 / PoE / 2 Puertos Gigabit / Techo o Pared",
+    "imagen": "assets/productos/rg-rap2260-g.png",
+    "caracteristicas": [
+      "Gestión centralizada en nube sin controlador local",
+      "Configuración por interfaz web y app móvil",
+      "Modos AP, router, mesh y repetidor universal",
+      "Administración de múltiples sedes desde una consola",
+      "Compatible con estándares 802.11a/b/g/n/ac/ax",
+      "Monitoreo remoto y actualizaciones sin costo adicional"
+    ]
+  },
+  {
+    "id": "203966",
+    "modelo": "RG-AP180",
+    "marca": "RUIJIE",
+    "categoria": "Redes Empresariales",
+    "destacado": false,
+    "titulo": "Punto de Acceso Wi-Fi 6 / Pared Interior / Doble Banda 1.775 Gbps / 4 Puertos LAN Gigabit / Uplink PoE / Bluetooth 5.0",
+    "imagen": "assets/productos/rg-ap180.png",
+    "caracteristicas": [
+      "Hasta 1.775 Gbps en doble banda 2.4 y 5 GHz",
+      "Cuatro puertos LAN Gigabit para TV, teléfono IP o PC",
+      "Uplink PoE In: un solo cable para datos y energía",
+      "Hasta 256 clientes concurrentes en modos Fat, Fit y Cloud",
+      "Gestión centralizada en Ruijie Cloud sin controlador local",
+      "Radio Bluetooth 5.0 (BLE) integrada en el mismo equipo"
+    ]
+  },
+  {
+    "id": "240661",
+    "modelo": "RG-NBS3200-48GT4XS-P-V2",
+    "marca": "RUIJIE",
+    "categoria": "Redes Empresariales",
+    "destacado": false,
+    "titulo": "Switch Administrable PoE / Capa 2+ / 48 Puertos Gigabit PoE+ / 4 SFP+ 10 Gb / 370 W / Montaje Rack 19\"",
+    "imagen": "assets/productos/rg-nbs3200-48gt4xs-p-v2.png",
+    "caracteristicas": [
+      "Alimenta hasta 48 cámaras IP, APs o teléfonos por PoE+",
+      "Presupuesto PoE de 370 W con hasta 30 W por puerto",
+      "4 puertos SFP+ de 10 Gb para enlace de fibra",
+      "Administración remota sin costo vía Ruijie Cloud",
+      "Link aggregation incrementa el ancho de banda del uplink",
+      "IGMP snooping reduce tráfico multicast y optimiza la red"
+    ]
+  },
+  {
+    "id": "214383",
+    "modelo": "RG-S6580-48CQ8QC",
+    "marca": "RUIJIE",
+    "categoria": "Redes Empresariales",
+    "destacado": false,
+    "titulo": "Switch de Centro de Datos / 48 Puertos DSFP 100GE / 8 QSFP-DD 400GE / 16.0 Tbps / Spine-Leaf VXLAN EVPN / 1 RU",
+    "imagen": "assets/productos/rg-s6580-48cq8qc.png",
+    "caracteristicas": [
+      "48 puertos DSFP 100GE para servidores de alta densidad",
+      "8 uplinks QSFP-DD 100/400GE para interconexión spine",
+      "Conmutación de 16.0 Tbps y 5350 Mpps de rendimiento",
+      "RDMA RoCEv2 con PFC y ECN para Ethernet sin pérdidas",
+      "Fuentes 1+1 y 6 ventiladores 5+1 intercambiables en caliente",
+      "Gestión por CLI, SNMP v1/v2c/v3, NETCONF y Python"
+    ]
+  },
+  {
+    "id": "219604",
+    "modelo": "RG-NBS5200-48GT4XS-UP",
+    "marca": "RUIJIE",
+    "categoria": "Redes Empresariales",
+    "destacado": false,
+    "titulo": "Switch Administrable Capa 3 / 48 Puertos Gigabit PoE+ / 8 Puertos PoE++ 90 W / 4 SFP+ 10 Gb / 740 W",
+    "imagen": "assets/productos/rg-nbs5200-48gt4xs-up.png",
+    "caracteristicas": [
+      "8 puertos PoE++ de hasta 90 W por puerto",
+      "Presupuesto PoE de 740 W para múltiples dispositivos",
+      "Cuatro uplinks SFP+ de 10 Gb para fibra",
+      "Conmutación de 176 Gbps y 132 Mpps",
+      "Gestión gratuita de por vida desde la nube",
+      "Protección de 6 kV en todos los puertos"
+    ]
+  },
+  {
+    "id": "233434",
+    "modelo": "RG-S6520-64CQ",
+    "marca": "RUIJIE",
+    "categoria": "Redes Empresariales",
+    "destacado": false,
+    "titulo": "Switch DCI / 64 Puertos QSFP28 100GE/40GE / 12.8 Tbps / 4,482 Mpps / VXLAN y M-LAG / Lossless Ethernet PFC+ECN / 2 RU",
+    "imagen": "assets/productos/rg-s6520-64cq.png",
+    "caracteristicas": [
+      "Arquitectura spine-leaf de alta densidad en solo 2 RU",
+      "RDMA sin pérdida mediante control PFC y ECN",
+      "Enlaces activo-activo entre switches con M-LAG",
+      "Virtualización VSU 2.0 para gestión unificada",
+      "Fuentes y ventiladores hot-swap con redundancia",
+      "264K MAC y 4,094 VLANs para segmentación"
+    ]
+  },
+  {
+    "id": "233432",
+    "modelo": "RG-S6580-24DC8QC",
+    "marca": "RUIJIE",
+    "categoria": "Redes Empresariales",
+    "destacado": false,
+    "titulo": "Switch de Centro de Datos / 24 Puertos QSFP56 200G / 8 Puertos QSFP-DD 400G / 16.0 Tbps / Capa 3 / 1 RU",
+    "imagen": "assets/productos/rg-s6580-24dc8qc.png",
+    "caracteristicas": [
+      "Conmutación de 16.0 Tbps y 5350 Mpps wire-speed",
+      "24 puertos QSFP56 200G para servidores de IA",
+      "8 uplinks QSFP-DD 400G concentrados en 1 RU",
+      "RDMA RoCEv2 con PFC y ECN sin pérdidas",
+      "VXLAN EVPN, BGP y OSPF para arquitectura Spine-Leaf",
+      "Fuentes 1+1 y ventiladores 5+1 hot-swap redundantes"
+    ]
+  },
+  {
+    "id": "239533",
+    "modelo": "U7-LR",
+    "marca": "UBIQUITI",
+    "categoria": "Redes Empresariales",
+    "destacado": false,
+    "titulo": "Punto de Acceso Wi-Fi 7 / Cobertura 160 m² (1750 ft²) / 300 Usuarios / 2.5 GbE Uplink / MIMO 3x3 en 5 GHz",
+    "imagen": "assets/productos/u7-lr.png",
+    "caracteristicas": [
+      "Wi-Fi 7 con velocidad de hasta 4.3 Gbps",
+      "Cobertura de hasta 160 m² para áreas de alta densidad",
+      "Soporta hasta 300 dispositivos conectados simultáneamente",
+      "Uplink 2.5 GbE para enlaces de alta velocidad",
+      "MIMO 3x3 en 5 GHz con MU-MIMO DL/UL",
+      "Antenas integradas con ganancia de hasta 6 dBi"
+    ]
+  },
+  {
+    "id": "227593",
+    "modelo": "U7-PRO",
+    "marca": "UBIQUITI",
+    "categoria": "Redes Empresariales",
+    "destacado": false,
+    "titulo": "Access Point Wi-Fi 7 / Tribanda 2.4/5/6 GHz / 6 Streams / Cobertura 140 m² (1,500 ft²) / Puerto 2.5 GbE / Techo o Pared",
+    "imagen": "assets/productos/u7-pro.png",
+    "caracteristicas": [
+      "Wi-Fi 7 tribanda con 6 spatial streams y MLO",
+      "Capacidad para más de 300 clientes simultáneos",
+      "Hasta 5.8 Gbps en la banda de 6 GHz",
+      "Uplink 2.5 GbE para eliminar cuellos de botella",
+      "Cobertura de 140 m² (1,500 ft²) por unidad",
+      "Montaje en techo o pared con alimentación PoE+"
+    ]
+  },
+  {
+    "id": "205324",
+    "modelo": "U6-PRO",
+    "marca": "UBIQUITI",
+    "categoria": "Redes Empresariales",
+    "destacado": false,
+    "titulo": "Access Point Wi-Fi 6 / Doble Banda 5.3 Gbps / MU-MIMO 4x4 / Cobertura 140 m (459.3 ft) / PoE 802.3af / 350+ Dispositivos",
+    "imagen": "assets/productos/u6-pro.png",
+    "caracteristicas": [
+      "Wi-Fi 6 con 6 cadenas de transmisión y OFDMA",
+      "MU-MIMO 4x4 en 5 GHz para mayor eficiencia",
+      "Cobertura de hasta 140 m² con 350+ dispositivos",
+      "Alimentación PoE 802.3af con consumo máximo de 13 W",
+      "Gestión centralizada vía app UniFi con VLAN y QoS",
+      "Antenas integradas de 4 dBi y 6 dBi"
+    ]
+  },
+  {
+    "id": "235088",
+    "modelo": "U6-MESH-PRO",
+    "marca": "UBIQUITI",
+    "categoria": "Redes Empresariales",
+    "destacado": false,
+    "titulo": "Punto de Acceso Wi-Fi 6 Mesh / 2.4 y 5 GHz / Cobertura 185 m² (2000 ft²) / IPX6 / 2 Puertos GbE PoE",
+    "imagen": "assets/productos/u6-mesh-pro.png",
+    "caracteristicas": [
+      "Wi-Fi 6 con 4 flujos espaciales y MU-MIMO 2x2",
+      "Cobertura exterior de 185 m² con antena omnidireccional integrada",
+      "Soporta más de 250 dispositivos conectados simultáneamente",
+      "Resistencia IPX6 para exposición directa a la intemperie",
+      "Alimentación PoE y puerto GbE secundario para enlace",
+      "Montaje versátil en pared o mástil con soportes incluidos"
+    ]
+  },
+  {
+    "id": "214100",
+    "modelo": "U6-ENTERPRISE",
+    "marca": "UBIQUITI",
+    "categoria": "Redes Empresariales",
+    "destacado": false,
+    "titulo": "Punto de Acceso Wi-Fi 6E / Tri-Banda 2.4/5/6 GHz / Mu-MIMO 4x4 / 600+ Usuarios / Puerto 2.5 GbE / PoE+ / 140 m² (1,500 ft²)",
+    "imagen": "assets/productos/u6-enterprise.png",
+    "caracteristicas": [
+      "Wi-Fi 6E tri-banda con 10 cadenas espaciales simultáneas",
+      "Soporta más de 600 dispositivos conectados en alta densidad",
+      "Puerto uplink 2.5 GbE para enlaces de backbone ultrarrápidos",
+      "Mu-MIMO 4x4 optimiza el rendimiento por cliente simultáneo",
+      "Alimentación PoE+ 802.3at mediante switch UniFi o inyector",
+      "Montaje en techo o pared con cobertura de 140 m²"
+    ]
+  },
+  {
+    "id": "239528",
+    "modelo": "U7-LITE",
+    "marca": "UBIQUITI",
+    "categoria": "Redes Empresariales",
+    "destacado": false,
+    "titulo": "Punto de Acceso Wi-Fi 7 / Doble Banda / Cobertura 115 m² (1,250 ft²) / 200 Clientes / Uplink 2.5 GbE PoE",
+    "imagen": "assets/productos/u7-lite.png",
+    "caracteristicas": [
+      "Wi-Fi 7 con 4 transmisiones espaciales (2×2 por banda)",
+      "Velocidad hasta 4.3 Gbps en banda de 5 GHz",
+      "Soporta hasta 200 clientes conectados simultáneamente",
+      "Uplink 2.5 GbE con PoE para instalación en techo",
+      "Antena de 5 dBi en 5 GHz para mayor alcance",
+      "Policarbonato estabilizado UV, opera de −30 a 40 °C"
+    ]
+  },
+  {
+    "id": "175658",
+    "modelo": "USW-PRO-48-POE",
+    "marca": "UBIQUITI",
+    "categoria": "Redes Empresariales",
+    "destacado": false,
+    "titulo": "Switch PoE / Capa 3 / 48 Puertos Gigabit PoE+ y PoE++ / 4 Puertos SFP+ 1/10G / 600 W / Pantalla Informativa",
+    "imagen": "assets/productos/usw-pro-48-poe.png",
+    "caracteristicas": [
+      "Gestión por realidad aumentada simplifica los cambios de red",
+      "48 puertos PoE+ y PoE++ con 600 W de presupuesto total",
+      "4 puertos SFP+ de 1/10G para enlaces de fibra",
+      "Ventiladores PWM con control inteligente de temperatura",
+      "Protección ESD/EMP de 16 kV aire y 12 kV contacto",
+      "Switching de Capa 3 con gestión Ethernet in-band"
+    ]
+  },
+  {
+    "id": "175657",
+    "modelo": "USW-PRO-24-POE",
+    "marca": "UBIQUITI",
+    "categoria": "Redes Empresariales",
+    "destacado": false,
+    "titulo": "Switch PoE / 24 Puertos Gigabit / 2 Puertos SFP+ 1/10G / 400 W PoE / Capa 3 / 1U Rack",
+    "imagen": "assets/productos/usw-pro-24-poe.png",
+    "caracteristicas": [
+      "24 puertos Gigabit con PoE 802.3af/at y 802.3bt",
+      "Presupuesto PoE de 400 W para dispositivos de alta demanda",
+      "2 puertos SFP+ 1/10G para enlaces de fibra óptica",
+      "Conmutación de 44 Gbps y 65.472 Mpps de reenvío",
+      "Funciones Capa 3 para enrutamiento y segmentación de red",
+      "Gestión centralizada gratuita mediante UniFi Network"
+    ]
+  },
+  {
+    "id": "228245",
+    "modelo": "UCG-ULTRA",
+    "marca": "UBIQUITI",
+    "categoria": "Redes Empresariales",
+    "destacado": false,
+    "titulo": "Gateway Cloud / Enrutamiento IDS/IPS 1 Gbps / 4 Puertos WAN / 5 Puertos LAN / 30+ Dispositivos UniFi / 300+ Clientes",
+    "imagen": "assets/productos/ucg-ultra.png",
+    "caracteristicas": [
+      "Enrutamiento IDS/IPS de 1 Gbps con 55,000 firmas",
+      "Administra 30+ equipos UniFi y 300+ clientes",
+      "Balanceo Multi-WAN y SD-WAN sin licenciamiento",
+      "Procesador quad-core 1.5 GHz con 3 GB de RAM",
+      "Puerto WAN 2.5 GbE y 5 puertos LAN Gigabit",
+      "Consumo energético de solo 6.2 W"
+    ]
+  },
+  {
+    "id": "232721",
+    "modelo": "UCG-MAX",
+    "marca": "UBIQUITI",
+    "categoria": "Redes Empresariales",
+    "destacado": false,
+    "titulo": "Gateway Cloud / 5 Puertos 2.5 GbE / Enrutamiento IPS 2.3 Gbps / 30 Dispositivos UniFi / 300+ Clientes / 512 GB NVMe",
+    "imagen": "assets/productos/ucg-max.png",
+    "caracteristicas": [
+      "Suite UniFi completa: Network, Protect, Access, Talk y Connect",
+      "Enrutamiento IDS/IPS de 2.3 Gbps con 55,000 firmas",
+      "5 puertos 2.5 GbE con roles WAN/LAN configurables",
+      "Almacenamiento NVMe de 512 GB ampliable hasta 2 TB",
+      "SD-WAN sin licenciamiento y múltiples protocolos VPN",
+      "Soporta hasta 30 dispositivos UniFi y 300+ clientes"
+    ]
+  },
+  {
+    "id": "245988",
+    "modelo": "GWN-7674",
+    "marca": "GRANDSTREAM",
+    "categoria": "Redes Empresariales",
+    "destacado": false,
+    "titulo": "Punto de Acceso Wi-Fi 7 / BE21000 / Puerto 10G PoE++ / 768 Clientes Concurrentes / MLO / Multi-RU",
+    "imagen": "assets/productos/gwn-7674.png",
+    "caracteristicas": [
+      "Wi-Fi 7 BE21000 con throughput agregado de 21 Gbps",
+      "MLO, Multi-RU y modulación 4096 QAM",
+      "Hasta 768 clientes concurrentes con QoS avanzado",
+      "Puerto 10G PoE++ con autoadaptación de energía",
+      "Cobertura de hasta 165 m (541.3 ft) en interiores",
+      "Controlador integrado para 50 APs y GDMS ilimitado"
+    ]
+  },
+  {
+    "id": "210527",
+    "modelo": "GWN7625",
+    "marca": "GRANDSTREAM",
+    "categoria": "Redes Empresariales",
+    "destacado": false,
+    "titulo": "Punto de Acceso Wi-Fi 5 / MU-MIMO 4x4:4 / 1.27 Gbps / Cobertura 175 m (574.1 ft) / 2 Puertos Gigabit PoE+ / 100+ Clientes",
+    "imagen": "assets/productos/gwn7625.png",
+    "caracteristicas": [
+      "MU-MIMO 4x4:4 en 5 GHz con beamforming de 6 antenas",
+      "Hasta 100 clientes concurrentes con QoS para baja latencia",
+      "Dos puertos Gigabit con PoE/PoE+ y autoadaptación de energía",
+      "16 SSIDs, 8 por radio, con redes mesh y portal cautivo",
+      "Controlador integrado para 50 APs GWN sin licencia",
+      "GWN Manager administra hasta 3000 APs centralizadamente"
+    ]
+  },
+  {
+    "id": "183557",
+    "modelo": "GWN7630LR",
+    "marca": "GRANDSTREAM",
+    "categoria": "Redes Empresariales",
+    "destacado": false,
+    "titulo": "Punto de Acceso Wi-Fi 5 / Exterior IP66 / Dual Band 4x4:4 / 1.27 Gbps / Cobertura 300 m (984.3 ft) / PoE+",
+    "imagen": "assets/productos/gwn7630lr.png",
+    "caracteristicas": [
+      "MU-MIMO 4x4:4 dual banda con beamforming hasta 1.27 Gbps",
+      "Carcasa IP66 resistente a la intemperie y al calor extremo",
+      "Más de 200 clientes concurrentes con QoS para baja latencia",
+      "Dos puertos Gigabit con PoE/PoE+ y autoadaptación de energía",
+      "16 SSIDs, redes mesh y portales cautivos configurables",
+      "Controlador integrado para 50 APs y GWN Manager hasta 3000"
+    ]
+  },
+  {
+    "id": "241004",
+    "modelo": "GWN7672",
+    "marca": "GRANDSTREAM",
+    "categoria": "Redes Empresariales",
+    "destacado": false,
+    "titulo": "Punto de Acceso Wi-Fi 7 / Tri-Banda BE11000 / 2 Puertos 5 Gigabit / PoE+ 802.3at / 384 Clientes / 48 SSIDs",
+    "imagen": "assets/productos/gwn7672.png",
+    "caracteristicas": [
+      "Wi-Fi 7 tri-banda con MLO y 4K-QAM hasta 11 Gbps",
+      "Dos puertos 5 Gigabit con PoE+ y 10 Gbps agregados",
+      "Soporta 384 clientes concurrentes con QoS avanzado WMM",
+      "48 SSIDs totales, 16 por radio, para segmentación",
+      "Canales de 320 MHz en 6 GHz maximizan throughput",
+      "Bluetooth LE 5.3 y controlador integrado para 50 APs"
+    ]
+  },
+  {
+    "id": "232776",
+    "modelo": "GWN7664ELR",
+    "marca": "GRANDSTREAM",
+    "categoria": "Redes Empresariales",
+    "destacado": false,
+    "titulo": "Punto de Acceso Wi-Fi 6 / AX6000 / Exterior IP68 / Cobertura 300 m (984.3 ft) / 500+ Clientes / PoE+",
+    "imagen": "assets/productos/gwn7664elr.png",
+    "caracteristicas": [
+      "500+ clientes simultáneos con QoS avanzado para baja latencia",
+      "Doble banda MU-MIMO con 1.77 Gbps agregados y OFDMA",
+      "Dos puertos Gigabit PoE/PoE+ con consumo máximo de 9 W",
+      "Controlador integrado para 50 APs y GWN.Cloud ilimitado",
+      "Seguridad WPA3 con arranque seguro y credenciales únicas",
+      "32 SSIDs, redes mesh y portales cautivos para segmentación"
+    ]
+  },
+  {
+    "id": "213481",
+    "modelo": "GWN7803P",
+    "marca": "GRANDSTREAM",
+    "categoria": "Redes Empresariales",
+    "destacado": false,
+    "titulo": "Switch PoE+ Administrable / 24 Puertos Gigabit / 4 SFP 1G / 360 W PoE / 56 Gbps / L2+ / Montaje en Rack",
+    "imagen": "assets/productos/gwn7803p.png",
+    "caracteristicas": [
+      "Presupuesto PoE+ de 360 W con hasta 30 W por puerto",
+      "Switching de 56 Gbps y reenvío de 41.66 mpps sin bloqueo",
+      "4 puertos SFP 1G para uplink de fibra óptica",
+      "Gestión centralizada en nube GWN sin costo de licencia",
+      "4K VLANs con 802.1Q, VLAN de voz y QinQ",
+      "Seguridad 802.1X, RADIUS, TACACS+ y DHCP snooping"
+    ]
+  },
+  {
+    "id": "220788",
+    "modelo": "GWN7806P",
+    "marca": "GRANDSTREAM",
+    "categoria": "Redes Empresariales",
+    "destacado": false,
+    "titulo": "Switch Gigabit PoE+ Administrable / 48 Puertos 10/100/1000 Mbps / 6 Puertos SFP+ 10G / 400 W PoE / 216 Gbps / Capa 3",
+    "imagen": "assets/productos/gwn7806p.png",
+    "caracteristicas": [
+      "48 puertos PoE+ con presupuesto total de 400 W",
+      "Hasta 30 W por puerto bajo IEEE 802.3af/at",
+      "6 uplinks SFP+ de 10G con DAC de hasta 5 m",
+      "Switching de 216 Gbps y reenvío de 160.702 mpps",
+      "Routing estático IPv4/IPv6 y 27 grupos de agregación",
+      "Gestión por GWN Manager, CLI, SNMP y DHCP"
+    ]
+  },
+  {
+    "id": "228926",
+    "modelo": "GWN7816P",
+    "marca": "GRANDSTREAM",
+    "categoria": "Redes Empresariales",
+    "destacado": false,
+    "titulo": "Switch Capa 3 / 48 Puertos Gigabit PoE+ / 6 Uplinks SFP+ 10G / PoE 740 W / Stacking 4 Equipos / Gestión Cloud",
+    "imagen": "assets/productos/gwn7816p.png",
+    "caracteristicas": [
+      "Conmutación de 216 Gbps y reenvío de 160.704 mpps",
+      "Presupuesto PoE de 740 W con 60 W en puertos 1-8",
+      "6 uplinks SFP+ de 10G con DAC hasta 5 m",
+      "Capa 3 con 12k rutas IPv4, OSPF y BGP",
+      "Stacking de 4 equipos con 32k MAC y 4k VLAN",
+      "PSU hot-swap de 920 W con ranura redundante opcional"
+    ]
+  },
+  {
+    "id": "213480",
+    "modelo": "GWN7802P",
+    "marca": "GRANDSTREAM",
+    "categoria": "Redes Empresariales",
+    "destacado": false,
+    "titulo": "Switch Gigabit PoE+ Administrable / 16 Puertos 10/100/1000 Mbps / 4 SFP Uplink / 240 W / 40 Gbps / 29.76 Mpps / Gestión Cloud",
+    "imagen": "assets/productos/gwn7802p.png",
+    "caracteristicas": [
+      "PoE+ de 240 W con hasta 30 W por puerto",
+      "Switching no bloqueante de 40 Gbps para 16 puertos",
+      "4 uplinks SFP de 1 Gbps para fibra",
+      "Gestión centralizada vía GWN Cloud sin costo",
+      "VLAN de voz, QinQ y 8 grupos de agregación",
+      "Seguridad 802.1x, RADIUS, TACACS+ y DHCP snooping"
+    ]
+  },
+  {
+    "id": "221772",
+    "modelo": "GWN7813P",
+    "marca": "GRANDSTREAM",
+    "categoria": "Redes Empresariales",
+    "destacado": false,
+    "titulo": "Switch Capa 3 PoE+ / 24 Puertos Gigabit / 4 SFP+ 10G / 360 W PoE / 128 Gbps / Administrable en Nube",
+    "imagen": "assets/productos/gwn7813p.png",
+    "caracteristicas": [
+      "Switching de 128 Gbps sin bloqueo en 28 puertos",
+      "Presupuesto PoE de 360 W con puertos de 60 W",
+      "4 uplinks SFP+ de 10G para agregación de 40 Gbps",
+      "Enrutamiento dinámico con OSPF, OSPFv3, RIP, RIPng y BGP",
+      "Stacking de 4 switches, 4K VLAN y 16K direcciones MAC",
+      "Administración en la nube gratuita con GWN Cloud"
+    ]
+  },
+  {
+    "id": "243290",
+    "modelo": "NUC6C04BU-ME",
+    "marca": "PANDUIT",
+    "categoria": "Infraestructura y Cableado",
+    "destacado": false,
+    "titulo": "Bobina UTP Cat 6 / 305 m (1000 ft) / 24 AWG / PVC CM / 4 Pares / 250 MHz / PoE",
+    "imagen": "assets/productos/nuc6c04bu-me.png",
+    "caracteristicas": [
+      "Certificación independiente canal eléctrico ANSI/TIA-568-C.2",
+      "Marcas de longitud descendentes para reducir desperdicio",
+      "Cinta divisoria para rendimiento robusto de pares trenzados",
+      "Atenuación reducida maximiza señal y ancho de banda",
+      "Soporta PoE 802.3af/at hasta 100 metros certificados",
+      "Aplicaciones voz/datos/video de alta velocidad"
+    ]
+  },
+  {
+    "id": "236530",
+    "modelo": "PUR6AHD04BU-G",
+    "marca": "PANDUIT",
+    "categoria": "Infraestructura y Cableado",
+    "destacado": false,
+    "titulo": "Cable UTP / Cat6A / 23 AWG / CMR Riser / 305 m (1000 ft) / Vari-MaTriX HD / Azul",
+    "imagen": "assets/productos/pur6ahd04bu-g.png",
+    "caracteristicas": [
+      "Conductores de cobre 23 AWG con aislamiento HDPE",
+      "Cinta Vari-MaTriX HD reduce crosstalk y diámetro",
+      "Certificación canal 100 m a 650 MHz",
+      "Compatible con PoE IEEE 802.3af/at/bt y UL 4299",
+      "Soporte 10GBASE-T hasta 650 MHz",
+      "Clasificación CMR (Riser) con cumplimiento UL 1666"
+    ]
+  },
+  {
+    "id": "74201",
+    "modelo": "NK688MBU",
+    "marca": "PANDUIT",
+    "categoria": "Infraestructura y Cableado",
+    "destacado": false,
+    "titulo": "Jack Keystone RJ45 / Categoría 6 / 8P8C / Terminación Impacto 110 / Sin Blindaje / Azul",
+    "imagen": "assets/productos/nk688mbu.png",
+    "caracteristicas": [
+      "Terminación de impacto estilo 110 para instalaciones rápidas y seguras",
+      "Compatible con Ethernet 10/100/1000 Mbps y alimentación PoE",
+      "Esquema de cableado T568A y T568B según norma industrial",
+      "Contactos con 50 microinches de oro para máxima durabilidad",
+      "Diseño compacto keystone estándar para espacios de distribución reducidos",
+      "Cumple con norma ANSI/TIA-568-C.2 y directiva RoHS"
+    ]
+  },
+  {
+    "id": "177961",
+    "modelo": "PUO6C04BL-CEG",
+    "marca": "PANDUIT",
+    "categoria": "Infraestructura y Cableado",
+    "destacado": false,
+    "titulo": "Cable UTP Cat6 / Planta Exterior con Gel / 4 Pares 23 AWG / 305 m (1000 ft) / Resistente a UV / -40 °C a 80 °C",
+    "imagen": "assets/productos/puo6c04bl-ceg.png",
+    "caracteristicas": [
+      "Relleno de gel bloquea humedad en instalaciones subterráneas",
+      "Cubierta de polietileno resistente a rayos UV y abrasión",
+      "Certificado para transmisiones de hasta 100 metros",
+      "Operación en climas extremos de -40 °C a 80 °C",
+      "Cruceta central separa los pares y reduce diafonía",
+      "Compatible con Power over Ethernet para CCTV IP y Wi-Fi"
+    ]
+  },
+  {
+    "id": "186765",
+    "modelo": "CJS6X88TGY",
+    "marca": "PANDUIT",
+    "categoria": "Infraestructura y Cableado",
+    "destacado": false,
+    "titulo": "Conector Jack RJ45 Blindado / Categoría 6A / 8 Posiciones 8 Cables / Terminación sin Impacto / Color Negro",
+    "imagen": "assets/productos/cjs6x88tgy.png",
+    "caracteristicas": [
+      "Terminación sin herramienta de impacto",
+      "Certificación IEEE 10GBASE-T para redes de alta velocidad",
+      "Chapado en oro 50μ para máxima conductividad",
+      "Compatible con cables sólidos y multifilares 22-26 AWG",
+      "Código de color azul para identificación de Categoría 6A",
+      "2500 ciclos de vida para instalaciones frecuentes"
+    ]
+  },
+  {
+    "id": "177965",
+    "modelo": "CJ6X88TGBU",
+    "marca": "PANDUIT",
+    "categoria": "Infraestructura y Cableado",
+    "destacado": false,
+    "titulo": "Conector Jack RJ45 / Cat 6A / Mini-Com TG / Sin Herramienta Impacto / 10GBase-T / 150m (492 pies) / Azul",
+    "imagen": "assets/productos/cj6x88tgbu.png",
+    "caracteristicas": [
+      "Terminación sin herramienta de impacto",
+      "Contactos chapados en oro 50μ\"",
+      "Compatible T568A/B con etiqueta universal",
+      "Certificado IEC 60603-7 y 60512-9-001",
+      "Soporta PoE+ y PoE++ hasta 100W",
+      "Rendimiento 10GBase-T a 150 metros"
+    ]
+  },
+  {
+    "id": "177978",
+    "modelo": "CJ688TGBL",
+    "marca": "PANDUIT",
+    "categoria": "Infraestructura y Cableado",
+    "destacado": false,
+    "titulo": "Jack RJ45 / Cat 6 / Mini-Com TG / Sin herramienta de impacto / 8P8C / Negro",
+    "imagen": "assets/productos/cj688tgbl.png",
+    "caracteristicas": [
+      "Terminación optimizada con movimiento hacia adelante",
+      "Compatibilidad con estándares T568A y T568B",
+      "Contactos con 50 μin de oro para máxima conductividad",
+      "Clasificado para 2500 ciclos IEEE 802.3",
+      "Soporta PoE+ y HDBaseT hasta 100W",
+      "No requiere herramienta de impacto para instalación"
+    ]
+  },
+  {
+    "id": "177960",
+    "modelo": "PFL6X04BU-CEG",
+    "marca": "PANDUIT",
+    "categoria": "Infraestructura y Cableado",
+    "destacado": false,
+    "titulo": "Bobina de Cable Blindado F/UTP / Cat6A / 23 AWG / 10GBase-T / LSZH / 305 m (1000 pies)",
+    "imagen": "assets/productos/pfl6x04bu-ceg.png",
+    "caracteristicas": [
+      "Blindaje metálico que minimiza interferencias electromagnéticas",
+      "Certificación 10GBase-T con alcance de 100 metros",
+      "Recubrimiento LSZH para protección ante incendios",
+      "Soporte de frecuencias hasta 500 MHz",
+      "Cruceta central integrada para separación de pares",
+      "Compatible con PoE IEEE 802.3at y redes inalámbricas"
+    ]
+  }
+]
