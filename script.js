@@ -228,10 +228,19 @@ function initializeCatalog(products) {
   const categoryFilter = document.querySelector("[data-category-filter]");
   const brandFilter = document.querySelector("[data-brand-filter]");
   const resultCount = document.querySelector("[data-catalog-count]");
-  const emptyState = document.querySelector("[data-catalog-empty]");
-  const clearButton = document.querySelector("[data-clear-filters]");
+  const emptyContainer = document.querySelector("[data-catalog-empty-container]");
   let selectedCategory = "";
   let selectedBrand = "";
+
+  const clearFilters = () => {
+    if (search) search.value = "";
+    selectedCategory = "";
+    selectedBrand = "";
+    resetFilterButtons(categoryFilter);
+    resetFilterButtons(brandFilter);
+    render();
+    if (search) search.focus();
+  };
 
   const render = () => {
     const query = (search ? search.value : "").trim().toLocaleLowerCase("es");
@@ -252,10 +261,27 @@ function initializeCatalog(products) {
     if (resultCount) {
       resultCount.textContent = `${visibleProducts.length} ${visibleProducts.length === 1 ? "producto" : "productos"}`;
     }
-    if (emptyState) {
-      emptyState.hidden = visibleProducts.length > 0;
+    if (emptyContainer) {
+      if (visibleProducts.length === 0) {
+        const emptyState = document.createElement("section");
+        emptyState.className = "catalog-empty";
+        const heading = document.createElement("h2");
+        heading.textContent = "No encontramos productos con esos filtros.";
+        const message = document.createElement("p");
+        message.textContent = "Prueba con otra búsqueda o restablece los filtros.";
+        const clearButton = document.createElement("button");
+        clearButton.className = "button button-primary";
+        clearButton.type = "button";
+        clearButton.textContent = "Limpiar filtros";
+        clearButton.addEventListener("click", clearFilters);
+        emptyState.append(heading, message, clearButton);
+        emptyContainer.replaceChildren(emptyState);
+      } else {
+        emptyContainer.replaceChildren();
+      }
     }
     grid.hidden = visibleProducts.length === 0;
+    grid.setAttribute("aria-busy", "false");
   };
 
   populateFilterButtons(
@@ -272,17 +298,6 @@ function initializeCatalog(products) {
   );
   if (search) {
     search.addEventListener("input", render);
-  }
-  if (clearButton) {
-    clearButton.addEventListener("click", () => {
-      if (search) search.value = "";
-      selectedCategory = "";
-      selectedBrand = "";
-      resetFilterButtons(categoryFilter);
-      resetFilterButtons(brandFilter);
-      render();
-      if (search) search.focus();
-    });
   }
   render();
 }
@@ -391,6 +406,7 @@ async function loadCatalog() {
     console.error("Unable to load the EUBRI product catalog.", error);
     if (grid) {
       grid.hidden = false;
+      grid.setAttribute("aria-busy", "false");
       grid.replaceChildren(createMessage("No fue posible cargar el catálogo. Intenta de nuevo más tarde.", "catalog-error"));
       const resultCount = document.querySelector("[data-catalog-count]");
       if (resultCount) resultCount.textContent = "Catálogo no disponible";
