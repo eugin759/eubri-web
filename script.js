@@ -88,6 +88,36 @@ function initializeSiteChrome() {
 }
 
 /**
+ * @brief Keeps the floating WhatsApp link above the footer when it enters the viewport.
+ * @return {void}
+ */
+function initializeWhatsappFloat() {
+  const whatsappFloat = document.querySelector(".whatsapp-float");
+  const footer = document.querySelector(".site-footer");
+  if (!whatsappFloat || !footer) {
+    return;
+  }
+
+  let animationFrame = null;
+  const updateBottomOffset = () => {
+    animationFrame = null;
+    const footerTop = footer.getBoundingClientRect().top;
+    const footerGap = 16;
+    const footerClearance = window.innerHeight - footerTop + footerGap;
+    whatsappFloat.style.bottom = `${Math.max(22, footerClearance)}px`;
+  };
+  const scheduleBottomOffsetUpdate = () => {
+    if (animationFrame === null) {
+      animationFrame = window.requestAnimationFrame(updateBottomOffset);
+    }
+  };
+
+  window.addEventListener("scroll", scheduleBottomOffsetUpdate, { passive: true });
+  window.addEventListener("resize", scheduleBottomOffsetUpdate);
+  updateBottomOffset();
+}
+
+/**
  * @brief Creates a safe text node wrapper for catalog and loading messages.
  * @param {string} message Message to display.
  * @param {string} className CSS class to assign.
@@ -478,6 +508,7 @@ async function initializePromotion() {
 }
 
 initializeSiteChrome();
+initializeWhatsappFloat();
 initializeContactLinks();
 loadCatalog();
 initializePromotion();
