@@ -2,6 +2,8 @@ User-agent: *
 Allow: /
 Disallow: /scripts/
 Disallow: /data/
+Allow: /data/catalogo.json
+Allow: /data/promo.json
 Disallow: /.github/
 
 Sitemap: https://eubri.mx/sitemap.xml

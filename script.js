@@ -512,3 +512,35 @@ initializeWhatsappFloat();
 initializeContactLinks();
 loadCatalog();
 initializePromotion();
+
+/**
+ * @brief Prepara la solicitud en el navegador y la envía a WhatsApp solo al confirmar.
+ */
+function initializeQuote() {
+  const form = document.getElementById("quote");
+  if (!form) return;
+  const service = form.querySelector("#service");
+  const city = form.querySelector("#city");
+  const equipment = form.querySelector("#equipment");
+  const scope = form.querySelector("#scope");
+  const selected = new URLSearchParams(location.search).get("servicio");
+  if ([...service.options].some(option => option.value === selected)) service.value = selected;
+
+  function updateMessage() {
+    scope.setCustomValidity(scope.value.trim() ? "" : "Describe lo que necesitas.");
+    const message = [
+      "Hola, EUBRI. Quisiera solicitar una cotización en línea.",
+      service.value && "Servicio: " + service.selectedOptions[0].textContent,
+      city.value.trim() && "Municipio: " + city.value.trim(),
+      equipment.value.trim() && "Equipo o software: " + equipment.value.trim(),
+      scope.value.trim()
+    ].filter(Boolean).join("\n");
+    form.querySelector("#message").textContent = message;
+    form.querySelector("#payload").value = message;
+  }
+  form.addEventListener("input", updateMessage);
+  form.addEventListener("submit", updateMessage);
+  window.addEventListener("pageshow", updateMessage);
+  updateMessage();
+}
+initializeQuote();
