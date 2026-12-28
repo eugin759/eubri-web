@@ -1,27 +1,12 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url>
-    <loc>https://eubri.mx/</loc>
-    <lastmod>2026-12-14</lastmod>
-  </url>
-  <url>
-    <loc>https://eubri.mx/servicios.html</loc>
-    <lastmod>2026-12-14</lastmod>
-  </url>
-  <url>
-    <loc>https://eubri.mx/catalogo.html</loc>
-    <lastmod>2026-12-14</lastmod>
-  </url>
-  <url>
-    <loc>https://eubri.mx/contacto.html</loc>
-    <lastmod>2026-12-14</lastmod>
-  </url>
-  <url>
-    <loc>https://eubri.mx/aviso-privacidad.html</loc>
-    <lastmod>2026-12-17</lastmod>
-  </url>
-  <url>
-    <loc>https://eubri.mx/terminos-condiciones.html</loc>
-    <lastmod>2026-12-17</lastmod>
-  </url>
+  <url><loc>https://eubri.mx/</loc></url>
+  <url><loc>https://eubri.mx/servicios.html</loc></url>
+  <url><loc>https://eubri.mx/capacitacion.html</loc></url>
+  <url><loc>https://eubri.mx/optimizacion-redes.html</loc></url>
+  <url><loc>https://eubri.mx/jornada-laboral.html</loc></url>
+  <url><loc>https://eubri.mx/catalogo.html</loc></url>
+  <url><loc>https://eubri.mx/contacto.html</loc></url>
+  <url><loc>https://eubri.mx/aviso-privacidad.html</loc></url>
+  <url><loc>https://eubri.mx/terminos-condiciones.html</loc></url>
 </urlset>

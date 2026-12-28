@@ -267,3 +267,72 @@ h1 { max-width: 650px; margin-bottom: 22px; font-size: clamp(42px, 5vw, 62px); l
   .contact-email-large { font-size: clamp(20px, 6vw, 26px); }
   .promo-content { padding: 42px 25px 28px; }
 }
+
+/* Navegación, servicios y cotización */
+:root { --muted:#496074; --teal:#086e84 }
+.nav-links { gap:clamp(15px,2.4vw,32px) }
+.nav-links [aria-current] { color:var(--teal); text-decoration:underline var(--gold) 3px; text-underline-offset:9px }
+.nav-links .nav-contact { background:var(--navy);color:white }
+.hero { padding:60px 0 }
+.hero-grid { grid-template-columns:1.35fr 1fr }
+.hero h1 { font-size:clamp(33px,3.6vw,50px); max-width:23ch }
+.hero-actions {gap:14px}
+.wa-direct {background:#096b50;color:white}
+.training,.tile {background:#edf6f8;border-radius:18px;padding:clamp(23px,3vw,40px)}
+.training h2,.action h2,.preview h2 {font-size:clamp(23px,2.3vw,31px);line-height:1.25;margin-bottom:14px;letter-spacing:-.035em}
+.training p,.tile p,.action p {color:var(--muted)}
+.training a {display:flex;align-items:center;justify-content:space-between;gap:8px;padding:13px 18px;margin-top:14px;background:white;border-radius:10px;font-weight:700;color:var(--navy)}
+.training a:hover {box-shadow:var(--shadow)}
+.training a span {color:var(--teal);font-size:22px}
+.trust-inner {font-size:15px;letter-spacing:.02em}
+.featured-products {padding:52px 0}
+.featured-products .section-heading {margin-bottom:22px}
+.page-hero {padding:55px 0 34px}
+.page-hero h1 {font-size:clamp(31px,4vw,47px);max-width:940px}
+.page-hero .container>p:not(.eyebrow) {max-width:910px}
+.content-block {padding-block:40px 68px}
+.content-block>p {margin:22px 0;max-width:1000px}
+.content-block>p a {color:var(--teal);text-decoration:underline;overflow-wrap:anywhere}
+.tiles {display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,310px),1fr));gap:18px;margin-block:20px 30px}
+.tile {padding:26px;display:flex;flex-direction:column}
+.tile h2 {font-size:21px;letter-spacing:-.035em;line-height:1.24}
+.tile p {margin-bottom:8px}
+.tile .text-link {margin-top:auto;padding-top:18px}
+.tile:target {outline:2px solid var(--teal)}
+.text-link {color:var(--teal);font-size:15px}
+.action {display:flex;align-items:center;justify-content:space-between;gap:30px;margin:36px 0}
+.action p {margin:0;max-width:690px}
+.action .button {flex:none;text-align:center;max-width:100%;line-height:1.4;padding-block:12px}
+.request {display:grid;grid-template-columns:1fr 1fr;gap:36px;align-items:start}
+.request label {display:block;margin-bottom:14px;color:var(--navy);font-weight:700}
+.request :is(input,textarea,select) {display:block;min-width:0;width:100%;margin-top:5px;padding:12px;font:400 16px 'DM Sans',Arial,sans-serif;color:var(--navy);background:#f0f7f8;border:1px solid #bbd3d8;border-radius:8px}
+.request input[type=hidden]{display:none}
+.request textarea {resize:vertical}
+.request>div {min-width:0}
+.preview {padding:clamp(20px,3.5vw,40px);background:var(--navy);border-radius:16px;color:white}
+.preview h2 {color:white}
+.preview output {display:block;overflow-wrap:anywhere;margin:20px 0 32px;white-space:pre-line}
+.preview button {font-family:inherit;border:none;cursor:pointer}
+.preview p {margin:20px 0 0;font-size:14px;color:#d6e2ef}
+:focus-visible {outline:3px solid #d38a00;outline-offset:4px}
+@media(max-width:910px){
+ .hero-grid,.request {grid-template-columns:1fr}
+ .action {flex-direction:column;align-items:flex-start;gap:16px}
+ .menu-toggle {display:block}
+ .nav-links {display:none;position:absolute;inset:100% 0 auto;background:white;box-shadow:var(--shadow);padding:20px 24px;flex-direction:column;align-items:stretch}
+ .nav-links.open {display:flex}
+ .hero,.page-hero {padding:36px 0}
+ .trust-inner {font-size:13px;padding:16px 0;gap:12px}
+ .footer-inner {flex-wrap:wrap}
+ .carousel-controls {gap:5px}
+ .content-block {padding-block:24px 40px}
+}
+@media(max-width:540px){
+ .hero-actions {align-items:stretch;gap:10px}
+ .trust-inner span {flex-basis:100%;text-align:center}
+ .training {padding:20px}
+ .training a {padding:12px}
+ .page-hero h1,.hero h1 {font-size:clamp(27px,7.8vw,36px)}
+ .action .button {width:100%}
+ .carousel-controls button {padding:8px 5px}
+}
